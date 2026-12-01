@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amigo Secreto Família Nascimento</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Tema único: noite de festa em Monte Sião — verde-pinheiro profundo, dourado de brinde, coral de lacre.
+   Layout: coluna estreita centrada, cartão lacrado como peça principal. */
+:root{
+  --bg:#0a1c18;
+  --surface:#0f2721;
+  --surface-2:#143128;
+  --line:#28493d;
+  --text:#f4eee2;
+  --muted:#9cb4a7;
+  --accent:#e9a63c;
+  --seal:#d9574a;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --body:"Karla","Helvetica Neue",Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);
+  background-image:radial-gradient(120% 80% at 50% -10%, #15362c 0%, rgba(10,28,24,0) 60%);
+  color:var(--text);
+  font-family:var(--body);
+  font-size:17px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  min-height:100%;
+}
+.wrap{
+  max-width:34rem;
+  margin:0 auto;
+  padding:2.25rem 1.25rem 3rem;
+  padding-left:max(1.25rem,env(safe-area-inset-left));
+  padding-right:max(1.25rem,env(safe-area-inset-right));
+  padding-top:max(2.25rem,env(safe-area-inset-top));
+  padding-bottom:max(3rem,env(safe-area-inset-bottom));
+  display:flex;
+  flex-direction:column;
+  gap:1.5rem;
+}
+header{display:flex;flex-direction:column;gap:.5rem;text-align:center}
+.eyebrow{
+  font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;
+}
+h1{
+  font-family:var(--display);
+  font-weight:900;
+  font-size:clamp(1.9rem,8vw,2.6rem);
+  line-height:1.05;
+  margin:0;
+  text-wrap:balance;
+  font-variation-settings:"SOFT" 40;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
+.chip{
+  font-size:.82rem;font-weight:500;
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:var(--muted);
+  padding:.3rem .7rem;border-radius:999px;
+  white-space:nowrap;
+}
+.chip b{color:var(--text);font-weight:700}
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:1.25rem;
+  padding:1.6rem 1.4rem;
+  display:flex;flex-direction:column;gap:1.1rem;
+  position:relative;
+  overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0 0 auto;height:3px;
+  background:linear-gradient(90deg,var(--seal),var(--accent));
+}
+.hi{font-family:var(--display);font-size:1.5rem;font-weight:600;margin:0;line-height:1.2}
+.hi span{color:var(--accent)}
+p{margin:0;color:var(--muted)}
+p.lead{color:var(--text)}
+.seal{
+  width:84px;height:84px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#e76a5c,var(--seal));
+  display:grid;place-items:center;
+  font-family:var(--display);font-weight:900;font-size:1.6rem;color:#fff4ea;
+  margin:.25rem auto;
+  box-shadow:0 6px 18px rgba(0,0,0,.35);
+  border:2px solid rgba(255,255,255,.14);
+}
+button{
+  font-family:var(--body);font-size:1rem;font-weight:700;
+  border-radius:.8rem;padding:.9rem 1.1rem;
+  border:1px solid transparent;cursor:pointer;
+  width:100%;
+}
+.btn-primary{background:var(--accent);color:#1a1208}
+.btn-primary:hover{filter:brightness(1.07)}
+.btn-ghost{background:transparent;color:var(--muted);border-color:var(--line)}
+.btn-ghost:hover{color:var(--text)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.warn{
+  font-size:.86rem;color:var(--muted);
+  border-left:2px solid var(--seal);padding-left:.75rem;
+}
+.reveal-name{
+  font-family:var(--display);
+  font-weight:900;
+  font-size:clamp(2.3rem,13vw,3.4rem);
+  line-height:1.02;
+  margin:0;
+  color:var(--accent);
+  text-wrap:balance;
+}
+.reveal-sub{font-size:.95rem;letter-spacing:.02em}
+.rules{
+  display:grid;gap:.6rem;
+  border-top:1px solid var(--line);padding-top:1rem;margin-top:.2rem;
+}
+.rule{display:flex;gap:.6rem;align-items:baseline;font-size:.92rem;color:var(--muted)}
+.rule b{color:var(--text);font-weight:700}
+.rule i{font-style:normal;color:var(--accent);font-weight:700;min-width:1.1rem}
+input[type=text]{
+  font-family:var(--body);font-size:1.1rem;
+  width:100%;padding:.8rem .9rem;border-radius:.7rem;
+  background:var(--surface-2);border:1px solid var(--line);color:var(--text);
+  letter-spacing:.3em;text-align:center;
+  font-variant-numeric:tabular-nums;
+}
+.err{color:#ffb0a6;font-size:.88rem;min-height:1.2em}
+footer{text-align:center;font-size:.8rem;color:var(--muted)}
+.hidden{display:none !important}
+canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:5}
+.pop{animation:pop .5s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes pop{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.pop{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="confetti" class="hidden" aria-hidden="true"></canvas>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Monte Sião &middot; Ano Novo</div>
+    <h1>Amigo Secreto Família Nascimento</h1>
+    <div class="chips">
+      <span class="chip">Presente a partir de <b>R$ 50</b></span>
+      <span class="chip"><b>22</b> participantes</span>
+    </div>
+  </header>
+
+  <section class="card" id="state-nolink">
+    <h2 class="hi">Cada um tem o seu link</h2>
+    <p class="lead">Esta página sozinha não mostra nada. O nome que cada um tirou fica guardado dentro do link que a pessoa recebeu no particular.</p>
+    <p>Se você não recebeu o seu, fala com a Rafaela que ela te manda.</p>
+  </section>
+
+  <section class="card hidden" id="state-sealed">
+    <h2 class="hi">Oi, <span id="greet-name">você</span>!</h2>
+    <div class="seal" aria-hidden="true">?</div>
+    <p class="lead">O nome que você tirou está guardado aqui dentro. Este link é só seu, ninguém mais tem.</p>
+    <p class="warn">Dá para abrir uma vez só. Então olha num cantinho, sem ninguém espiando a sua tela.</p>
+    <button class="btn-primary" id="btn-ask">Quero ver quem eu tirei</button>
+  </section>
+
+  <section class="card hidden" id="state-revealed">
+    <p class="reveal-sub">O seu amigo secreto é</p>
+    <h2 class="reveal-name" id="reveal-name">—</h2>
+    <div class="rules">
+      <div class="rule"><i>1</i><span>O presente é de <b>no mínimo R$ 50</b>.</span></div>
+      <div class="rule"><i>2</i><span>A troca vai ser em <b>Monte Sião</b>.</span></div>
+      <div class="rule"><i>3</i><span>Agora é segredo. Não conta pra ninguém e não dá dica.</span></div>
+    </div>
+    <p class="warn">Anota o nome agora, viu? Quando fechar esta página ela não mostra mais.</p>
+  </section>
+
+  <section class="card hidden" id="state-opened">
+    <h2 class="hi">Você já viu o seu</h2>
+    <p class="lead">O nome foi guardado e não aparece mais nesta página.</p>
+    <p>Esqueceu quem era? Pede o <b>código de liberação</b> para a Rafaela e digita aqui embaixo. Ela libera sem ver quem você tirou.</p>
+    <input type="text" id="unlock-input" inputmode="numeric" maxlength="4" placeholder="0000" aria-label="Código de liberação">
+    <p class="err" id="unlock-err"></p>
+    <button class="btn-primary" id="btn-unlock">Liberar e mostrar</button>
+  </section>
+
+  <section class="card hidden" id="state-bad">
+    <h2 class="hi">Esse link não abriu</h2>
+    <p class="lead">Pode ser que ele tenha sido cortado na hora de copiar.</p>
+    <p>Pede para a Rafaela mandar o seu link completo de novo.</p>
+  </section>
+</div>
+
+<script type="application/json" id="vault">{"entries": {"638ccaf8ee2d8820": "TvqfvelfUCBXd9HbWuZ2ma3kIg0LczH9KVIuEA==", "711ef5f6d707b22d": "D5gyTF3vLYyWhwejzYQvMV4MBsQfDjk2U7pUDdTUa+FM", "ba0dbe3ac10cd0cc": "UF7uT98pGeFzhv8hzcy+GoSMdL+S4u+5CcKkPS83", "fd24b3ca94ec1677": "GiEqCLy6SMOiNt8XFmdao+Y0xYKHdvgF9H70uu+HYQEh", "3da656eff7228dd3": "7z1fTIEktkWSZYGf+gtoR64cpSs99btsNipO", "dbd33134c91b5342": "CTPIlvgoaSFwwhqidfjVrDSf6dw64IUOp2uCtw==", "e9b54870efe6436a": "bVjmmmBxv/OUrnWXO0XsSJwNZ0tLj4p32zwh1gqoIw==", "e501650758578b12": "6ZzNG12s0+QrG+WZgr2Vbh1u8GjSy+ffxndjeWI=", "68d30d7646dd63fd": "3ikCbw82oY4QHUAASlzm/rwDpeIid4qVWxvwM+o=", "0e172ba80fe4c1df": "iDoTGObyinZr1qF6phL/y4tgYdDePmee4+j0YtmS", "a4b6afa878b9e0ac": "gihCDc9G4MmA5W+cgOi9mnpeCwI6H8n7a6cO6q+Vctvf1A==", "f98dd3ade675ef53": "3ZkkZ3/I/i/rp8yb8xr1V8HUsWnTRX4y2QtPtDKXyxNz", "f08ba0e5917ecc0d": "FBIAlAVq2kapvHgUgBMIEIjrsmCowGvj2OTpbUY=", "dbe7b6906909c2dc": "hPtXmJJr5HNjd3XoozB1Sc+WZlPBE+wfasNcJGU=", "cb9082afe7a712ac": "x3uxd3zzpJni3FW+gcmnR0eZntkR+//Xu7xT6KYR8VbK", "b3f5187735250180": "T/NIOAu7hPJ7mEoJjhP55Ww1KCOyh26kePHgjw==", "5b261584877455a7": "7QY3s9zYMVgSDZAEsFdk5a8gd11O7XC0+5Z2Mgs=", "56deabe3086bebeb": "eEqr0SUMEo2kzNagVpNJjmpAdzMGbzRTrM8=", "ccc9246c31201128": "YqGC+UC08CuEdnBzHMO4jBnw4KcvhpXeP95B", "739aa17fd983b6de": "Prd/ToZv92+H93PN/s5k+dV4JylRUbClthtvLMn+", "84aa12703b69a3e6": "inWb5NXzdgCKjXY700GvVsddagdO/KaeEIkGTg==", "4f283a38b0a3875e": "xHiuNld5PrKVDpIkvM0Y+qRInsNjM7lET2XeCA==", "557b767f831ce179": "lQBLIcpBLDJKjRWGABG1MULaqaJcICwFCC++nZsNPNRWywO19Q=="}, "unlock": "4ad083c360f9af1e"}</script>
+<script>
+(function(){
+  "use strict";
+  var vault = JSON.parse(document.getElementById("vault").textContent);
+  var enc = new TextEncoder();
+  var dec = new TextDecoder();
+  var payload = null, slotKey = null;
+
+  function show(id){
+    ["nolink","sealed","revealed","opened","bad"].forEach(function(s){
+      document.getElementById("state-"+s).classList.toggle("hidden", s !== id);
+    });
+  }
+  function hex(buf){
+    return Array.prototype.map.call(new Uint8Array(buf), function(b){
+      return b.toString(16).padStart(2,"0");
+    }).join("");
+  }
+  async function sha(str){ return await crypto.subtle.digest("SHA-256", enc.encode(str)); }
+  async function keystream(token, len){
+    var out = new Uint8Array(len), off = 0, i = 0;
+    while(off < len){
+      var d = new Uint8Array(await sha(token + "|" + i));
+      for(var j=0; j<d.length && off<len; j++, off++) out[off] = d[j];
+      i++;
+    }
+    return out;
+  }
+  function b64bytes(b64){
+    var bin = atob(b64), arr = new Uint8Array(bin.length);
+    for(var i=0;i<bin.length;i++) arr[i] = bin.charCodeAt(i);
+    return arr;
+  }
+  function token(){
+    return (location.hash || "").replace(/^#/, "").trim().toLowerCase();
+  }
+  function readFlag(key){
+    try { return localStorage.getItem(key); } catch(e){ return null; }
+  }
+  function writeFlag(key){
+    try { localStorage.setItem(key, "1"); } catch(e){}
+  }
+  function clearFlag(key){
+    try { localStorage.removeItem(key); } catch(e){}
+  }
+
+  function confetti(){
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var cv = document.getElementById("confetti");
+    var ctx = cv.getContext("2d");
+    var w = cv.width = window.innerWidth, h = cv.height = window.innerHeight;
+    cv.classList.remove("hidden");
+    var colors = ["#e9a63c","#d9574a","#f4eee2","#6fbf9b"];
+    var bits = [];
+    for (var i=0;i<90;i++){
+      bits.push({
+        x: Math.random()*w, y: -20 - Math.random()*h*0.5,
+        r: 3 + Math.random()*4, vy: 1.6 + Math.random()*2.4,
+        vx: -0.8 + Math.random()*1.6, a: Math.random()*Math.PI,
+        va: -0.1 + Math.random()*0.2,
+        c: colors[(Math.random()*colors.length)|0]
+      });
+    }
+    var start = performance.now();
+    (function frame(t){
+      var age = t - start;
+      ctx.clearRect(0,0,w,h);
+      bits.forEach(function(b){
+        b.x += b.vx; b.y += b.vy; b.a += b.va;
+        ctx.save();
+        ctx.translate(b.x, b.y);
+        ctx.rotate(b.a);
+        ctx.globalAlpha = age > 2600 ? Math.max(0, 1 - (age-2600)/900) : 1;
+        ctx.fillStyle = b.c;
+        ctx.fillRect(-b.r, -b.r*0.5, b.r*2, b.r);
+        ctx.restore();
+      });
+      if (age < 3500) requestAnimationFrame(frame);
+      else { ctx.clearRect(0,0,w,h); cv.classList.add("hidden"); }
+    })(start);
+  }
+
+  function doReveal(){
+    var el = document.getElementById("reveal-name");
+    el.textContent = payload.r;
+    show("revealed");
+    document.getElementById("state-revealed").classList.add("pop");
+    if (slotKey) writeFlag(slotKey);
+    confetti();
+  }
+
+  async function boot(){
+    var tk = token();
+    if (!tk){ show("nolink"); return; }
+
+    var id = hex(await sha("id|" + tk)).slice(0,16);
+    var blob = vault.entries[id];
+    if (!blob){ show("bad"); return; }
+
+    var ct = b64bytes(blob);
+    var ks = await keystream(tk, ct.length);
+    var pt = new Uint8Array(ct.length);
+    for (var i=0;i<ct.length;i++) pt[i] = ct[i] ^ ks[i];
+    try { payload = JSON.parse(dec.decode(pt)); }
+    catch(e){ show("bad"); return; }
+
+    slotKey = (tk === "previa") ? null : "amigosecreto2027:" + id;
+    document.getElementById("greet-name").textContent = payload.g;
+
+    if (slotKey && readFlag(slotKey)) show("opened");
+    else show("sealed");
+  }
+
+  document.getElementById("btn-ask").addEventListener("click", doReveal);
+
+  document.getElementById("btn-unlock").addEventListener("click", async function(){
+    var code = document.getElementById("unlock-input").value.trim();
+    var err = document.getElementById("unlock-err");
+    if (!code){ err.textContent = "Digita os 4 números do código."; return; }
+    var h = hex(await sha("unlock|" + code)).slice(0,16);
+    if (h !== vault.unlock){ err.textContent = "Código errado. Confere com a Rafaela."; return; }
+    err.textContent = "";
+    if (slotKey) clearFlag(slotKey);
+    doReveal();
+  });
+  document.getElementById("unlock-input").addEventListener("keydown", function(e){
+    if (e.key === "Enter") document.getElementById("btn-unlock").click();
+  });
+
+  window.addEventListener("hashchange", function(){ location.reload(); });
+  boot();
+})();
+</script>
+</body>
+</html>
