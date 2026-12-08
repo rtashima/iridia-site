@@ -122,6 +122,11 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
   text-wrap:balance;
 }
 .reveal-sub{font-size:.95rem;letter-spacing:.02em}
+.ideas{border-top:1px solid var(--line);padding-top:1rem;display:flex;flex-direction:column;gap:.55rem}
+.ideas-title{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.ideas ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.45rem}
+.ideas li{background:var(--surface-2);border:1px solid var(--line);border-radius:.6rem;
+  padding:.4rem .7rem;font-size:.92rem;color:var(--text)}
 .rules{
   display:grid;gap:.6rem;
   border-top:1px solid var(--line);padding-top:1rem;margin-top:.2rem;
@@ -174,6 +179,10 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:5}
   <section class="card hidden" id="state-revealed">
     <p class="reveal-sub">O seu amigo secreto é</p>
     <h2 class="reveal-name" id="reveal-name">—</h2>
+    <div class="ideas hidden" id="ideas">
+      <p class="ideas-title">Ideias de presente</p>
+      <ul id="ideas-list"></ul>
+    </div>
     <div class="rules">
       <div class="rule"><i>1</i><span>O presente é de <b>no mínimo R$ 50</b>.</span></div>
       <div class="rule"><i>2</i><span>A troca vai ser em <b>Monte Sião</b>.</span></div>
@@ -198,7 +207,7 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:5}
   </section>
 </div>
 
-<script type="application/json" id="vault">{"entries": {"638ccaf8ee2d8820": "TvqfvelfUCBXd9HbWuZ2ma3kIg0LczH9KVIuEA==", "711ef5f6d707b22d": "D5gyTF3vLYyWhwejzYQvMV4MBsQfDjk2U7pUDdTUa+FM", "ba0dbe3ac10cd0cc": "UF7uT98pGeFzhv8hzcy+GoSMdL+S4u+5CcKkPS83", "fd24b3ca94ec1677": "GiEqCLy6SMOiNt8XFmdao+Y0xYKHdvgF9H70uu+HYQEh", "3da656eff7228dd3": "7z1fTIEktkWSZYGf+gtoR64cpSs99btsNipO", "dbd33134c91b5342": "CTPIlvgoaSFwwhqidfjVrDSf6dw64IUOp2uCtw==", "e9b54870efe6436a": "bVjmmmBxv/OUrnWXO0XsSJwNZ0tLj4p32zwh1gqoIw==", "e501650758578b12": "6ZzNG12s0+QrG+WZgr2Vbh1u8GjSy+ffxndjeWI=", "68d30d7646dd63fd": "3ikCbw82oY4QHUAASlzm/rwDpeIid4qVWxvwM+o=", "0e172ba80fe4c1df": "iDoTGObyinZr1qF6phL/y4tgYdDePmee4+j0YtmS", "a4b6afa878b9e0ac": "gihCDc9G4MmA5W+cgOi9mnpeCwI6H8n7a6cO6q+Vctvf1A==", "f98dd3ade675ef53": "3ZkkZ3/I/i/rp8yb8xr1V8HUsWnTRX4y2QtPtDKXyxNz", "f08ba0e5917ecc0d": "FBIAlAVq2kapvHgUgBMIEIjrsmCowGvj2OTpbUY=", "dbe7b6906909c2dc": "hPtXmJJr5HNjd3XoozB1Sc+WZlPBE+wfasNcJGU=", "cb9082afe7a712ac": "x3uxd3zzpJni3FW+gcmnR0eZntkR+//Xu7xT6KYR8VbK", "b3f5187735250180": "T/NIOAu7hPJ7mEoJjhP55Ww1KCOyh26kePHgjw==", "5b261584877455a7": "7QY3s9zYMVgSDZAEsFdk5a8gd11O7XC0+5Z2Mgs=", "56deabe3086bebeb": "eEqr0SUMEo2kzNagVpNJjmpAdzMGbzRTrM8=", "ccc9246c31201128": "YqGC+UC08CuEdnBzHMO4jBnw4KcvhpXeP95B", "739aa17fd983b6de": "Prd/ToZv92+H93PN/s5k+dV4JylRUbClthtvLMn+", "84aa12703b69a3e6": "inWb5NXzdgCKjXY700GvVsddagdO/KaeEIkGTg==", "4f283a38b0a3875e": "xHiuNld5PrKVDpIkvM0Y+qRInsNjM7lET2XeCA==", "557b767f831ce179": "lQBLIcpBLDJKjRWGABG1MULaqaJcICwFCC++nZsNPNRWywO19Q=="}, "unlock": "4ad083c360f9af1e"}</script>
+<script type="application/json" id="vault">{"entries": {"638ccaf8ee2d8820": "TvqfvelfUCBXd9HbWuZ2ma3kIg0LczH9i4B/T1gI2VrNRx11XnYnnXE58iOFjAaACHMq1kD4abieR1HtXgEhRNIk/We4k7/poP5xUiPxbTvP1ch5uWWipEdXzQ==", "711ef5f6d707b22d": "D5gyTF3vLYyWhwejzYQvMV4MBsQfDjk2U7pUDdTUa+Ed/6PEoWadGoa8j1WncDfa8q2nhHSWl29CIVUtfPsK0Q==", "ba0dbe3ac10cd0cc": "UF7uT98pGeFzhv8hzcy+GoSMdL+S4u+5CcKkPS9mWlf2AZymi4fwsn4Qf6RHdwbui1HusCvrpeVXOwbMoWvXsKJinnPbvyPgTIbPhPUqRKPOi5PtTCPSvtVeqZsov800j2J6VZlW", "fd24b3ca94ec1677": "GiEqCLy6SMOiNt8XFmdao+Y0xYKHdvgF9H70uu+HYQFwwWjyaI53XE7R5L9T2FkIk2iZtsZ6", "3da656eff7228dd3": "7z1fTIEktkWSZYGf+gtoR64cpSs99btsNiof7vroC9w+/PaK0fpMBxL470o21Sr8uSMvwHt8bA2JF8IVLcan", "dbd33134c91b5342": "CTPIlvgoaSFwwhqidfjVrDSf6dw64IUOp2uC5mEayjao0ujk0xknbksMo5QMYCa3gvPhdlJrFStO5hZ2fNqovOWZ", "e9b54870efe6436a": "bVjmmmBxv/OUrnWXO0XsSJwNZ0tLj4p32zwh1gqqEx2HwzX4SmDsxZpCDKXnZFAcY0ZPXzQKWZjd3netinQML821r0IFeX7ZJwlJLPkuqqTPy6K8tUsH9iyi8eE6DrM=", "e501650758578b12": "6ZzNG12s0+QrG+WZgr2Vbh1u8GjSy+ffxndjeTPhduaArAkZHIohgJOc/uDQ4LLBkWu5yigU0l06YITI+LGw8T1YczeYVB6wc1Qt9z/Hv5OFQPHOx0wqDx+R7lJ6QCX7Sp43e1BmOnhLwAw=", "68d30d7646dd63fd": "3ikCbw82oY4QHUAASlzm/rwDpeIid4qVWxvwM7sVn1jqaIfep/TR1VJ3xDoJsJ1HC+PnRKwR6k+xOpW2ga52FHmIU9nzK0RI/aYdY+Y=", "0e172ba80fe4c1df": "iDoTGObyinZr1qF6phL/y4tgYdDePmee4+j0YtnDEIStyt+r6T0NpzBVCXkFKk7m0xxOP8yGdtTOdMhPQEGZ0o8iknUYQYWvXg==", "a4b6afa878b9e0ac": "gihCDc9G4MmA5W+cgOi9mnpeCwI6H8n7a6cO6q+VctvfhY1y1Ixw7BoY2hAHrg8bjj6WAdRnEv+6GB+fs3ldOhvSoFYAw6PrjMbgPjWalC9XOa3A", "f98dd3ade675ef53": "3ZkkZ3/I/i/rp8yb8xr1V8HUsWnTRX4y2QtPtDKXyxFdDqLOtKd5/q0PNLbn9MVYF2Uiv5bDzYDpR78o/05/8lApq/agWg6KobjrGJmZcY/nyJKDIB6kHXWve9Gm", "f08ba0e5917ecc0d": "FBIAlAVq2kapvNrG0R0EEti7qnqqp13kxOn+PRkDGH1uaSwGFvjiTfb7F+epk18iRrHVwWu/snOP8k0MiP83f15emP1t4ABJbdhNJYb1Hr/MVJ+S2gmf9f6aGYzTrhpn4lWM", "dbe7b6906909c2dc": "hPtXmJJr5HNjd3XoozB1Sc+WZlPBE+wfasNcJDS/36iRsYnVe7UagcVJlzVjen5DRF+VBQKZwAtd0sZ0h2S8rkk4KA==", "cb9082afe7a712ac": "x3uxd3zzpJni3FW+gcmnR0eZntkR+//Xu7xT6KYR8Vabs0e0qTQo7aJa1Htkb4szN4M8gpO9KWf2hXI8ZUBTtnajQd7aAqEEis0oypYlXyuyBiCWuAogp8RDR1o=", "b3f5187735250180": "T/NIOAu7hPJ7mEoJjhP55Ww1KCOyh26kePHg3sUbKpz6PP1cyI9rXe0SiOTGX6DMDA==", "5b261584877455a7": "7QY3s9zYMVgSDZAEsFdk5a8gd11O7XC0+5Z2MloBqUR+SZ+5t141WJNPtnMGsuFhc9tpYsBzu/oR7dO/KceuZoqPd2HpTgeQrcA=", "56deabe3086bebeb": "eEqr0SUMEo2kzNagVpNJjmpAdzMGbzRTrJ5dr5dsP8SPrqOTKDC4zxac8FqGep5e8C30Oh/GOuqJ+0JAeeTRe5ZUm/3TsQ==", "ccc9246c31201128": "YqGC+UC08CuEdnBzHMO4jBnw4KcvhpXeP94Q8Glhj0TC/EFQW42CYQmQJwgzMtWXbUA6FN7KhqBM1SpiKWuliM61", "739aa17fd983b6de": "Prd/ToZv92+H93PN/s5k+dV4JylRUbClthtvLMmvktnQK5sa2KWc3odLdBQbm/dgaeNZD2UvtF2R+5OMswIYuNCKKT99KGtzwPUQ1yw9IL82QxAQYah2U/F+4vNcEIE=", "84aa12703b69a3e6": "inWb5NXzdgCKjXY700GvVsddagdO/KaeEIkGH087qDV/aDHum23HO6h4sFyiIKq/Qp2lnUzKlV+7JXS5Lpk4/l1nhIkE0sZIwZANxaZMX8BiRXaGnawkdPRs6J7xGTYqWw==", "4f283a38b0a3875e": "xHiuNld5PrKVDpIkvM0Y+qRInsNjM7lET2XeWfLA4oT4y9yMn/cJ6ZqjYSlcRM1OkjHYRZc7f7M8N5/UTrTbvXzTESdkoG6Zc2xaPxV6+99aApKT3qK1Y+CJpZ+O", "557b767f831ce179": "lQBLIcpBLDJKjRWGABG1MULaqaJcICwFCC++nZsNPNRWywO1pHJjCh566quzA3gWwKjIuYJLfr0rTWZWDQh9Z53cW2NHBPztYekKUrYFEbxQ7MB4uC045Q=="}, "unlock": "4ad083c360f9af1e"}</script>
 <script>
 (function(){
   "use strict";
@@ -282,8 +291,22 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:5}
   }
 
   function doReveal(){
-    var el = document.getElementById("reveal-name");
-    el.textContent = payload.r;
+    document.getElementById("reveal-name").textContent = payload.r;
+
+    var cx = document.getElementById("ideas");
+    var ul = document.getElementById("ideas-list");
+    ul.textContent = "";
+    if (payload.s && payload.s.length){
+      payload.s.forEach(function(item){
+        var li = document.createElement("li");
+        li.textContent = item;
+        ul.appendChild(li);
+      });
+      cx.classList.remove("hidden");
+    } else {
+      cx.classList.add("hidden");
+    }
+
     show("revealed");
     document.getElementById("state-revealed").classList.add("pop");
     if (slotKey) writeFlag(slotKey);
