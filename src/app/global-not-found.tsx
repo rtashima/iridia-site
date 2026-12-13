@@ -10,18 +10,18 @@ export const metadata: Metadata = {
 export default function GlobalNotFound() {
   return (
     <html lang="pt-BR" className={fontClassName}>
-      <body className="bg-ivory font-sans text-ink antialiased">
+      <body className="bg-[#0A0D12] font-sans text-white antialiased">
         <main className="mx-auto flex min-h-screen w-full max-w-3xl flex-col justify-center px-6 py-20">
-          <p className="text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-[#1E4D7B]">IRIDIA Consulting</p>
-          <h1 className="mt-4 font-serif text-4xl font-medium tracking-tight text-[#0B1B32]">Esta página não existe.</h1>
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-[#5C6670]">
+          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-[#0092CA]">IRIDIA Consulting</p>
+          <h1 className="mt-4 text-4xl font-medium tracking-[-0.03em] text-white">Esta página não existe.</h1>
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-white/65">
             O endereço não corresponde a uma página da IRIDIA. This address does not match a page on the site.
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/" className="inline-flex whitespace-nowrap rounded-sm bg-[#0B1B32] px-5 py-3 text-sm font-semibold text-[#F6F3EE]">
+          <div className="mt-8 flex flex-wrap gap-6 text-sm font-medium">
+            <Link href="/" className="border-b border-white pb-0.5">
               Início
             </Link>
-            <Link href="/en" className="inline-flex whitespace-nowrap rounded-sm border border-[#0B1B32] px-5 py-3 text-sm font-semibold text-[#0B1B32]">
+            <Link href="/en" className="border-b border-white/40 pb-0.5 text-white/80">
               English home
             </Link>
           </div>

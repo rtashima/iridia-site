@@ -1,20 +1,19 @@
-import Link from "next/link";
+import { ArrowLink, container } from "@/components/ui";
 import { ui } from "@/lib/dictionary";
 import { paths } from "@/lib/routes";
 import type { Locale } from "@/lib/site";
 
 export function NotFoundView({ locale }: { locale: Locale }) {
   return (
-    <section className="bg-ivory">
-      <div className="mx-auto w-full max-w-page px-5 py-24 sm:px-8 lg:px-10">
-        <h1 className="max-w-xl font-serif text-4xl font-medium tracking-tight text-navy">{ui.notFoundTitle[locale]}</h1>
-        <p className="mt-4 max-w-xl text-base leading-relaxed text-mute">{ui.notFoundBody[locale]}</p>
-        <Link
-          href={paths.home[locale]}
-          className="mt-8 inline-flex items-center whitespace-nowrap rounded-sm bg-navy px-5 py-3 text-sm font-semibold text-paper"
-        >
-          {ui.homeLink[locale]}
-        </Link>
+    <section className="bg-obsidian text-white">
+      <div className={`${container} py-40`}>
+        <h1 className="max-w-xl font-medium tracking-display text-4xl leading-[1.08]">{ui.notFoundTitle[locale]}</h1>
+        <p className="mt-4 max-w-xl text-base leading-relaxed text-white/65">{ui.notFoundBody[locale]}</p>
+        <div className="mt-8">
+          <ArrowLink href={paths.home[locale]} light>
+            {ui.homeLink[locale]}
+          </ArrowLink>
+        </div>
       </div>
     </section>
   );

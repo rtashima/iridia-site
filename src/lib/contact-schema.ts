@@ -1,13 +1,6 @@
 import { z } from "zod";
 
-export const topicIds = [
-  "avsec",
-  "customs",
-  "sanitary",
-  "representation",
-  "corporate",
-  "other",
-] as const;
+export const topicIds = ["avsec", "infrastructure", "customs", "institutional", "other"] as const;
 
 export type TopicId = (typeof topicIds)[number];
 

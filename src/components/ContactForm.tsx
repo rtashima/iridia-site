@@ -10,7 +10,7 @@ import type { Locale } from "@/lib/site";
 type Status = "idle" | "sending" | "success" | "error";
 
 const inputClass =
-  "mt-2 w-full border border-line bg-white px-3 py-3 text-sm text-ink outline-none focus:border-navy";
+  "mt-2 w-full border border-line bg-white px-3 py-3 text-sm text-ink outline-none focus:border-ink";
 
 export function ContactForm({ locale }: { locale: Locale }) {
   const [status, setStatus] = useState<Status>("idle");
@@ -98,9 +98,9 @@ export function ContactForm({ locale }: { locale: Locale }) {
   if (status === "success") {
     return (
       <div className="border border-line bg-white p-8" role="status">
-        <h2 className="font-serif text-3xl font-medium text-navy">{formCopy.successTitle[locale]}</h2>
+        <h2 className="text-3xl font-medium tracking-display text-ink">{formCopy.successTitle[locale]}</h2>
         <p className="mt-4 text-sm leading-relaxed text-mute">{formCopy.successBody[locale]}</p>
-        <button type="button" className="mt-6 text-sm font-semibold text-royal" onClick={() => setStatus("idle")}>
+        <button type="button" className="mt-6 text-sm font-medium text-iris" onClick={() => setStatus("idle")}>
           {formCopy.another[locale]}
         </button>
       </div>
@@ -108,9 +108,9 @@ export function ContactForm({ locale }: { locale: Locale }) {
   }
 
   return (
-    <form onSubmit={onSubmit} noValidate className="border border-line bg-white p-6 sm:p-8">
+    <form onSubmit={onSubmit} noValidate>
       {banner ? (
-        <p role="alert" className="mb-6 border border-line bg-paper px-4 py-3 text-sm text-navy">
+        <p role="alert" className="mb-6 border border-line bg-stone px-4 py-3 text-sm text-ink">
           {banner}
         </p>
       ) : null}
@@ -160,22 +160,22 @@ export function ContactForm({ locale }: { locale: Locale }) {
 
       <div className="mt-5">
         <label className="flex items-start gap-3 text-sm leading-relaxed text-ink">
-          <input type="checkbox" name="consent" className="mt-1 h-4 w-4 accent-navy" required />
+          <input type="checkbox" name="consent" className="mt-1 h-4 w-4 accent-iris" required />
           <span>
             {formCopy.consent[locale]}{" "}
-            <Link href={paths.privacy[locale]} className="font-semibold text-royal underline decoration-royal/30 underline-offset-4">
+            <Link href={paths.privacy[locale]} className="font-medium text-iris underline decoration-iris/30 underline-offset-4">
               {locale === "pt" ? "Política de Privacidade" : "Privacy Policy"}
             </Link>
             .
           </span>
         </label>
-        {fields.consent ? <p className="mt-2 text-sm text-royal">{fields.consent}</p> : null}
+        {fields.consent ? <p className="mt-2 text-sm text-iris">{fields.consent}</p> : null}
       </div>
 
       <button
         type="submit"
         disabled={status === "sending"}
-        className="mt-6 inline-flex items-center justify-center whitespace-nowrap rounded-sm bg-navy px-5 py-3 text-sm font-semibold text-paper hover:bg-navy-mid disabled:opacity-60"
+        className="mt-8 inline-flex items-center justify-center whitespace-nowrap bg-obsidian px-6 py-3.5 text-sm font-medium text-white hover:bg-carbon disabled:opacity-60"
       >
         {status === "sending" ? formCopy.sending[locale] : formCopy.submit[locale]}
       </button>
@@ -196,12 +196,12 @@ function Field({
 }) {
   return (
     <div>
-      <label htmlFor={htmlFor} className="text-sm font-semibold text-navy">
+      <label htmlFor={htmlFor} className="text-[11px] font-medium uppercase tracking-[0.16em] text-mute">
         {label}
       </label>
       {children}
       {error ? (
-        <p className="mt-1.5 text-sm text-royal" role="alert">
+        <p className="mt-1.5 text-sm text-iris" role="alert">
           {error}
         </p>
       ) : null}

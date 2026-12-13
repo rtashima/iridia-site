@@ -6,26 +6,23 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        navy: {
-          DEFAULT: "#0B1B32",
-          mid: "#0F2440",
-          raised: "#16304F",
-        },
-        paper: "#F6F3EE",
-        ivory: "#FBF9F6",
-        ink: "#1A2332",
-        mute: "#5C6670",
-        line: "#E4DCD2",
-        royal: "#1E4D7B",
-        steel: "#3E5870",
-        mist: "#D5DEE6",
+        obsidian: "#0A0D12",
+        carbon: "#111418",
+        stone: "#F4F4F2",
+        ink: "#111315",
+        mute: "#5E656C",
+        line: "rgba(17, 19, 21, 0.14)",
+        iris: "#0092CA",
+        "iris-deep": "#0077A8",
       },
       fontFamily: {
         sans: ["var(--font-sans)", "Helvetica Neue", "Arial", "sans-serif"],
-        serif: ["var(--font-serif)", "Georgia", "Times New Roman", "serif"],
+      },
+      letterSpacing: {
+        display: "-0.03em",
       },
       maxWidth: {
-        page: "72rem",
+        page: "88rem",
       },
     },
   },

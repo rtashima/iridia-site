@@ -35,7 +35,6 @@ export function LanguageBanner({ locale }: { locale: Locale }) {
   const pathname = usePathname() || "/";
   const visible = useSyncExternalStore(subscribe, () => mismatch(locale), () => false);
   const copy = ui.banner[locale];
-
   if (!visible) return null;
 
   function dismiss() {
@@ -48,14 +47,14 @@ export function LanguageBanner({ locale }: { locale: Locale }) {
   }
 
   return (
-    <div className="border-b border-line bg-paper">
-      <div className="mx-auto flex w-full max-w-page flex-col gap-3 px-5 py-3 text-sm sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-10">
-        <p className="text-ink">{copy.text}</p>
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-          <Link href={translatePath(pathname)} className="font-semibold text-royal underline decoration-royal/30 underline-offset-4">
+    <div className="fixed inset-x-0 top-[4.75rem] z-40 border-b border-white/10 bg-obsidian/95 text-white">
+      <div className="mx-auto flex w-full max-w-page flex-col gap-2 px-5 py-2.5 text-xs sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-12">
+        <p className="text-white/70">{copy.text}</p>
+        <div className="flex gap-5">
+          <Link href={translatePath(pathname)} className="font-medium text-white">
             {copy.go}
           </Link>
-          <button type="button" onClick={dismiss} className="font-medium text-mute hover:text-navy">
+          <button type="button" onClick={dismiss} className="text-white/50 hover:text-white">
             {copy.stay}
           </button>
         </div>

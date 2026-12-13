@@ -6,7 +6,7 @@ import type { ReactNode } from "react";
 function Anchor({ href = "", children }: { href?: string; children?: ReactNode }) {
   if (href.startsWith("/")) {
     return (
-      <Link href={href} className="text-royal underline decoration-royal/30 underline-offset-4">
+      <Link href={href} className="text-iris underline decoration-iris/40 underline-offset-4">
         {children}
       </Link>
     );
@@ -15,7 +15,7 @@ function Anchor({ href = "", children }: { href?: string; children?: ReactNode }
   return (
     <a
       href={href}
-      className="text-royal underline decoration-royal/30 underline-offset-4"
+      className="text-iris underline decoration-iris/40 underline-offset-4"
       {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
     >
       {children}
@@ -25,7 +25,7 @@ function Anchor({ href = "", children }: { href?: string; children?: ReactNode }
 
 export function MdxBody({ source }: { source: string }) {
   return (
-    <div className="prose prose-neutral max-w-none prose-headings:font-medium prose-headings:tracking-tight prose-p:leading-relaxed prose-li:leading-relaxed prose-a:text-royal">
+    <div className="prose prose-neutral max-w-none prose-headings:font-medium prose-headings:tracking-tight prose-p:leading-relaxed prose-li:leading-relaxed prose-a:text-iris">
       <MDXRemote
         source={source}
         options={{

@@ -5,7 +5,7 @@ export function Logo({
   tone?: "default" | "reverse";
   className?: string;
 }) {
-  const wordmark = tone === "reverse" ? "#F4F0E8" : "#393e46";
+  const wordmark = tone === "reverse" ? "#FFFFFF" : "#111315";
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"

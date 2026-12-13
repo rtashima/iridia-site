@@ -82,10 +82,10 @@ Replace the four starter notes by editing or swapping those files. There is no G
 | --- | --- |
 | `/` | `/en` |
 | `/servicos` | `/en/services` |
-| `/servicos/aviacao-avsec` | `/en/services/aviation-avsec` |
-| `/servicos/comercio-exterior-aduana` | `/en/services/foreign-trade-customs` |
-| `/servicos/licenciamento-sanitario-cargas-controladas` | `/en/services/sanitary-licensing-controlled-cargo` |
-| `/servicos/representacao-regulatoria` | `/en/services/regulatory-representation` |
+| `/servicos/avsec-controle-qualidade` | `/en/services/avsec-quality-control` |
+| `/servicos/projetos-infraestrutura-aeroportuaria` | `/en/services/airport-projects-infrastructure` |
+| `/servicos/alfandegamento-recintos-courier` | `/en/services/bonded-premises-courier` |
+| `/servicos/assuntos-regulatorios-aviacao-civil` | `/en/services/civil-aviation-regulatory-affairs` |
 | `/setores` | `/en/sectors` |
 | `/insights`, `/insights/[slug]` | `/en/insights`, `/en/insights/[slug]` |
 | `/sobre` | `/en/about` |
@@ -93,6 +93,6 @@ Replace the four starter notes by editing or swapping those files. There is no G
 | `/privacidade` | `/en/privacy` |
 | `/termos` | `/en/terms` |
 
-Corporate structuring is a complementary section on the services pages (`#estruturacao-societaria` / `#corporate-structuring`). It is not a primary practice page.
+The four practices are AVSEC and national representation of air operators, airport projects and infrastructure, bonding and courier, and civil-aviation regulatory affairs.
 
 `/amigo-secreto` still serves the existing family page, with `noindex`. It is outside the consulting navigation.

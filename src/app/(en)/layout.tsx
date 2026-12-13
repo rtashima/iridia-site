@@ -7,7 +7,7 @@ import { layoutMetadata } from "@/lib/seo";
 import "@/app/globals.css";
 
 export const viewport: Viewport = {
-  themeColor: "#0B1B32",
+  themeColor: "#0A0D12",
   width: "device-width",
   initialScale: 1,
 };
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 export default function EnglishLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={fontClassName}>
-      <body className="bg-ivory font-sans text-ink antialiased">
+      <body className="bg-white font-sans text-ink antialiased">
         <SiteShell locale="en">{children}</SiteShell>
       </body>
     </html>

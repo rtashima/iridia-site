@@ -12,30 +12,26 @@ body {
 }
 
 body {
-  background: #fbf9f6;
-  color: #1a2332;
+  background: #ffffff;
+  color: #111315;
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background: #d5dee6;
-  color: #0b1b32;
+  background: #0092ca;
+  color: #ffffff;
 }
 
 :focus-visible {
-  outline: 2px solid #1e4d7b;
+  outline: 2px solid #0092ca;
   outline-offset: 3px;
-}
-
-.dark-surface :focus-visible {
-  outline-color: #f4f0e8;
 }
 
 .prose h2,
 .prose h3 {
-  font-family: var(--font-serif), Georgia, serif;
+  font-family: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
   font-weight: 500;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.03em;
 }
 
 .prose a {

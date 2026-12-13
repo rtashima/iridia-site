@@ -12,7 +12,7 @@ export function SiteShell({ locale, children }: { locale: Locale; children: Reac
       <JsonLd locale={locale} />
       <a
         href="#conteudo"
-        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:bg-white focus:px-4 focus:py-2 focus:text-navy"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:bg-white focus:px-4 focus:py-2 focus:text-ink"
       >
         {ui.skip[locale]}
       </a>

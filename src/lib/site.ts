@@ -5,6 +5,7 @@ export const site = {
   phoneDisplay: "+55 11 3428-4267",
   phoneTel: "+551134284267",
   whatsapp: "https://wa.me/551134284267",
+  linkedin: "https://www.linkedin.com/company/iridiaconsulting",
   locations: ["São Paulo", "Guarulhos"] as const,
 } as const;
 

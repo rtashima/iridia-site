@@ -1,28 +1,30 @@
-import { ContactBand, PageIntro, container } from "@/components/ui";
-import { home, pages, sectors, ui } from "@/lib/dictionary";
+import { ArrowLink, PageHero, container } from "@/components/ui";
+import { pages, sectors, ui } from "@/lib/dictionary";
 import { paths } from "@/lib/routes";
 import type { Locale } from "@/lib/site";
 
 export function SectorsPage({ locale }: { locale: Locale }) {
   return (
     <>
-      <PageIntro eyebrow={pages.sectors.label[locale]} title={pages.sectors.title[locale]} lede={pages.sectors.lead[locale]} />
-      <section className="bg-ivory">
+      <PageHero title={pages.sectors.title[locale]} lede={pages.sectors.lead[locale]} image="/images/terminal-glass.jpg" imageAlt="" />
+      <section className="bg-white">
         <div className={container}>
-          <ol className="divide-y divide-line border-y border-line">
+          <ol className="border-t border-line">
             {sectors.map((sector, index) => (
-              <li key={sector.title.pt} className="grid gap-4 py-10 sm:grid-cols-12">
-                <p className="font-serif text-2xl text-royal sm:col-span-2">0{index + 1}</p>
+              <li key={sector.title.en} className="grid gap-4 border-b border-line py-12 sm:grid-cols-12 sm:gap-8">
+                <p className="text-sm font-medium text-iris sm:col-span-2">0{index + 1}</p>
                 <div className="sm:col-span-10">
-                  <h2 className="font-serif text-3xl font-medium tracking-tight text-navy">{sector.title[locale]}</h2>
-                  <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink">{sector.body[locale]}</p>
+                  <h2 className="font-medium tracking-display text-3xl leading-tight sm:text-4xl">{sector.title[locale]}</h2>
+                  <p className="mt-4 max-w-2xl text-base leading-relaxed text-mute">{sector.body[locale]}</p>
                 </div>
               </li>
             ))}
           </ol>
+          <div className="py-14">
+            <ArrowLink href={paths.contact[locale]}>{ui.cta[locale]}</ArrowLink>
+          </div>
         </div>
       </section>
-      <ContactBand title={home.ctaTitle[locale]} body={home.ctaBody[locale]} href={paths.contact[locale]} cta={ui.cta[locale]} />
     </>
   );
 }

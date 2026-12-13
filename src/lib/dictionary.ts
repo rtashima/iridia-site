@@ -13,7 +13,7 @@ export const ui = {
   read: { pt: "Ler o texto", en: "Read the note" },
   allInsights: { pt: "Todos os textos", en: "All notes" },
   backInsights: { pt: "Insights", en: "Insights" },
-  backServices: { pt: "Serviços", en: "Services" },
+  backServices: { pt: "Atuação", en: "Practice" },
   context: { pt: "O contexto", en: "The context" },
   deliverables: { pt: "O que entregamos", en: "What we deliver" },
   authorities: { pt: "Órgãos e interfaces", en: "Authorities and interfaces" },
@@ -44,37 +44,39 @@ export const ui = {
 } as const;
 
 export const nav = [
-  { key: "services" as const, label: { pt: "Serviços", en: "Services" } },
+  { key: "services" as const, label: { pt: "Atuação", en: "Practice" } },
   { key: "sectors" as const, label: { pt: "Setores", en: "Sectors" } },
   { key: "insights" as const, label: { pt: "Insights", en: "Insights" } },
-  { key: "about" as const, label: { pt: "Sobre", en: "About" } },
+  { key: "about" as const, label: { pt: "Liderança", en: "Leadership" } },
 ];
 
 export const topics: { id: TopicId; label: L }[] = [
-  { id: "avsec", label: { pt: "Aviação e AVSEC", en: "Aviation and AVSEC" } },
+  {
+    id: "avsec",
+    label: {
+      pt: "AVSEC e representação de operadores aéreos",
+      en: "AVSEC and air-operator representation",
+    },
+  },
+  {
+    id: "infrastructure",
+    label: {
+      pt: "Projetos e infraestrutura aeroportuária",
+      en: "Airport projects and infrastructure",
+    },
+  },
   {
     id: "customs",
-    label: { pt: "Comércio exterior e aduana", en: "Foreign trade and customs" },
-  },
-  {
-    id: "sanitary",
     label: {
-      pt: "Licenciamento sanitário e cargas controladas",
-      en: "Sanitary licensing and controlled cargo",
+      pt: "Alfandegamento, recintos e courier",
+      en: "Bonding, premises and courier",
     },
   },
   {
-    id: "representation",
+    id: "institutional",
     label: {
-      pt: "Representação regulatória contínua",
-      en: "Continuous regulatory representation",
-    },
-  },
-  {
-    id: "corporate",
-    label: {
-      pt: "Estruturação societária e representação legal",
-      en: "Corporate structuring and legal representation",
+      pt: "Assuntos regulatórios e interlocução",
+      en: "Regulatory affairs and institutional interface",
     },
   },
   { id: "other", label: { pt: "Outro assunto", en: "Another matter" } },
@@ -86,42 +88,23 @@ export function topicLabel(id: TopicId, locale: Locale) {
 
 export const home = {
   title: {
-    pt: "IRIDIA Consulting — Consultoria regulatória para operações complexas no Brasil",
-    en: "IRIDIA Consulting — Regulatory consulting for complex operations in Brazil",
+    pt: "IRIDIA Consulting — Representação AVSEC e assuntos regulatórios da aviação no Brasil",
+    en: "IRIDIA Consulting — AVSEC representation and aviation regulatory affairs in Brazil",
   },
   description: {
-    pt: "Consultoria regulatória especializada para operações complexas em ambientes altamente regulados no Brasil. ANAC e AVSEC, Receita Federal, Anvisa, Vigiagro e Polícia Federal.",
-    en: "Specialist regulatory consulting for complex operations in highly regulated environments in Brazil. ANAC and AVSEC, the Federal Revenue, Anvisa, Vigiagro and the Federal Police.",
+    pt: "Representação nacional AVSEC, controle de qualidade e assuntos regulatórios para operadores aéreos e projetos aeroportuários no Brasil. ANAC, Receita Federal, Polícia Federal e concessionárias.",
+    en: "National AVSEC representation, quality control and regulatory affairs for air operators and airport projects in Brazil. ANAC, the Federal Revenue, the Federal Police and concessionaires.",
   },
   h1: {
-    pt: "Consultoria regulatória especializada para operações complexas em ambientes altamente regulados no Brasil.",
-    en: "Specialist regulatory consulting for complex operations in highly regulated environments in Brazil.",
+    pt: "A representação AVSEC que operadores aéreos internacionais precisam no Brasil.",
+    en: "The AVSEC representation international air operators need in Brazil.",
   },
   lead: {
-    pt: "A IRIDIA estrutura e conduz a conformidade de empresas que operam sob a interface da ANAC, da Receita Federal, da Anvisa, do Vigiagro e da Polícia Federal. A mesma equipe sênior permanece do diagnóstico à representação contínua.",
-    en: "IRIDIA structures and runs compliance for companies that operate on the interface with ANAC, the Federal Revenue, Anvisa, Vigiagro and the Federal Police. The same senior team stays from diagnosis through continuous representation.",
+    pt: "Controle de qualidade, programas de segurança e a interface com ANAC, Receita Federal, Polícia Federal e concessionárias. Liderança sênior, do diagnóstico à autoridade.",
+    en: "Quality control, security programmes and the interface with ANAC, the Federal Revenue, the Federal Police and concessionaires. Senior leadership, from diagnosis to the authority.",
   },
-  secondary: { pt: "Áreas de atuação", en: "Areas of work" },
-  domainsLabel: { pt: "Onde a IRIDIA atua", en: "Where IRIDIA works" },
-  deliverablesLabel: { pt: "O que entregamos", en: "What we deliver" },
-  deliverablesTitle: {
-    pt: "Quatro resultados concretos.",
-    en: "Four concrete outcomes.",
-  },
-  deliverables: {
-    pt: [
-      "Habilitação e alfandegamento de recintos junto à Receita Federal.",
-      "Representação AVSEC contínua perante a ANAC e a administração aeroportuária.",
-      "Estruturação de AFE e licenciamento Anvisa para armazenagem e movimentação de produtos regulados.",
-      "Interface direta com órgãos federais, do protocolo à manutenção da autorização.",
-    ],
-    en: [
-      "Licensing and bonding of premises with the Federal Revenue.",
-      "Continuous AVSEC representation before ANAC and the airport administration.",
-      "Structuring of AFE and Anvisa licensing for storage and movement of regulated products.",
-      "A direct interface with federal authorities, from filing through maintenance of the authorisation.",
-    ],
-  },
+  secondary: { pt: "Ver a atuação", en: "See the practice" },
+  domainsLabel: { pt: "Atuação", en: "Practice" },
   sectorsLabel: { pt: "Setores", en: "Sectors" },
   sectorsTitle: {
     pt: "Empresas cuja operação não anda sem a autoridade competente.",
@@ -133,7 +116,15 @@ export const home = {
     pt: "Fundadora e Head de Assuntos Regulatórios",
     en: "Founder & Head of Regulatory Affairs",
   },
-  founderLink: { pt: "Sobre a IRIDIA", en: "About IRIDIA" },
+  founderLink: { pt: "Liderança", en: "Leadership" },
+  statement: {
+    pt: "Uma fundadora. O mandato inteiro.",
+    en: "One founder. The whole mandate.",
+  },
+  statementBody: {
+    pt: "A IRIDIA é uma prática fundada e conduzida por Rafaela Tashima. O trabalho permanece com quem o abre, ao lado do jurídico, dos projetistas e das equipes técnicas do cliente — sem um segundo time para o protocolo.",
+    en: "IRIDIA is a practice founded and led by Rafaela Tashima. The work stays with the person who opens it, beside counsel, the designers and the client’s technical teams — without a second team for the filing.",
+  },
   insightsLabel: { pt: "Insights", en: "Insights" },
   insightsTitle: {
     pt: "Notas sobre a interface com o órgão — quando há o que dizer.",
@@ -152,102 +143,96 @@ export const home = {
 export const sectors = [
   {
     title: {
-      pt: "Companhias aéreas internacionais",
-      en: "International airlines",
+      pt: "Operadores aéreos internacionais",
+      en: "International air operators",
     },
     body: {
-      pt: "Operações regulares e novas rotas no Brasil, em que AVSEC, a interface com a ANAC e a relação com o operador aeroportuário precisam estar resolvidas antes de a malha pressionar o prazo.",
-      en: "Scheduled operations and new routes in Brazil, where AVSEC, the interface with ANAC and the relationship with the airport operator need to be settled before the network presses the deadline.",
+      pt: "Operações regulares e novas rotas que precisam de responsável nacional AVSEC, programas de segurança e uma interface estável com a ANAC e o aeroporto.",
+      en: "Scheduled operations and new routes that need a national AVSEC representative, security programmes and a stable interface with ANAC and the airport.",
     },
   },
   {
     title: {
-      pt: "Operadores logísticos e ground handling",
-      en: "Logistics operators and ground handling",
+      pt: "Projetos, hangares e infraestrutura",
+      en: "Projects, hangars and infrastructure",
     },
     body: {
-      pt: "Operadores que executam serviço em ambiente aeroportuário e precisam de conformidade AVSEC, de procedimentos coerentes com a regulação e de interface com a administração aeroportuária.",
-      en: "Operators that perform services in an airport environment and need AVSEC compliance, procedures consistent with the regulation, and an interface with the airport administration.",
+      pt: "Obras em ambiente aeroportuário — hangares de manutenção, terminais e áreas alfandegadas — em que a planta e a autoridade precisam andar juntas.",
+      en: "Works in an airport environment — maintenance hangars, terminals and bonded areas — where the drawing and the authority have to move together.",
     },
   },
   {
     title: {
-      pt: "E-commerce cross-border e courier",
-      en: "Cross-border e-commerce and courier",
+      pt: "Recintos alfandegados e courier",
+      en: "Bonded premises and courier",
     },
     body: {
-      pt: "Redes de remessa expressa e operações de comércio transfronteiriço que precisam de conformidade aduaneira e de um modelo compatível com as regras da Receita Federal para esse fluxo.",
-      en: "Express-consignment networks and cross-border commerce operations that need customs compliance and a model compatible with the Federal Revenue rules for that flow.",
+      pt: "Recintos especiais e operações de remessa que dependem de habilitação, integração regulatória e conformidade contínua perante a Receita Federal.",
+      en: "Special premises and consignment operations that depend on licensing, regulatory integration and ongoing compliance before the Federal Revenue.",
     },
   },
   {
     title: {
-      pt: "Importadores de cargas reguladas",
-      en: "Importers of regulated cargo",
+      pt: "Concessionárias e comissões de segurança",
+      en: "Concessionaires and security commissions",
     },
     body: {
-      pt: "Empresas que armazenam ou movimentam cosméticos, produtos de higiene, produtos regulados e cargas sensíveis, e que precisam saber qual autorização cada atividade dispara.",
-      en: "Companies that store or move cosmetics, hygiene products, regulated goods and sensitive cargo, and that need to know which authorisation each activity triggers.",
+      pt: "A relação com a administração aeroportuária e as Comissões de Segurança Aeroportuária, quando a operação vive dentro do aeroporto.",
+      en: "The relationship with the airport administration and the Airport Security Commissions, when the operation lives inside the airport.",
     },
   },
 ];
 
 export const pages = {
   services: {
-    label: { pt: "Serviços", en: "Services" },
-    title: { pt: "Áreas de atuação", en: "Areas of work" },
+    label: { pt: "Atuação", en: "Practice" },
+    title: { pt: "Quatro frentes. Uma liderança.", en: "Four fronts. One leadership." },
     description: {
-      pt: "Quatro frentes regulatórias: aviação e AVSEC, comércio exterior e aduana, licenciamento sanitário e representação contínua. A estruturação societária entra quando a operação a exige.",
-      en: "Four regulatory fronts: aviation and AVSEC, foreign trade and customs, sanitary licensing and continuous representation. Corporate structuring comes in when the operation requires it.",
+      pt: "AVSEC e representação de operadores aéreos, projetos e infraestrutura aeroportuária, alfandegamento e courier, e interlocução institucional com as autoridades da aviação civil.",
+      en: "AVSEC and air-operator representation, airport projects and infrastructure, bonding and courier, and the institutional interface with the civil aviation authorities.",
     },
     lead: {
-      pt: "Quatro frentes. A estruturação societária e a representação legal entram quando a operação as exige — não como anúncio de entrada.",
-      en: "Four fronts. Corporate structuring and legal representation come in when the operation requires them — not as the way in.",
+      pt: "A frente principal é AVSEC e a representação nacional de operadores aéreos. As outras três existem porque a operação aeroportuária as puxa — projeto, recinto e a relação contínua com o órgão.",
+      en: "The lead front is AVSEC and national representation of air operators. The other three exist because an airport operation pulls them in — the project, the premises and the continuous relationship with the authority.",
     },
   },
   sectors: {
     label: { pt: "Setores", en: "Sectors" },
-    title: {
-      pt: "Quem procura a IRIDIA",
-      en: "Who comes to IRIDIA",
-    },
+    title: { pt: "Onde a operação acontece.", en: "Where the operation happens." },
     description: {
-      pt: "Companhias aéreas internacionais, operadores logísticos e de ground handling, e-commerce cross-border e courier, e importadores de cargas reguladas.",
-      en: "International airlines, logistics and ground-handling operators, cross-border e-commerce and courier, and importers of regulated cargo.",
+      pt: "Operadores aéreos internacionais, projetos e hangares, recintos alfandegados e courier, concessionárias e comissões de segurança aeroportuária.",
+      en: "International air operators, projects and hangars, bonded premises and courier, concessionaires and airport security commissions.",
     },
     lead: {
-      pt: "O que essas operações têm em comum não é um setor genérico. É a dependência de uma autoridade federal para funcionar no Brasil.",
-      en: "What these operations share is not a generic sector. It is dependence on a federal authority in order to function in Brazil.",
+      pt: "O ponto em comum é o aeroporto e a autoridade que o regula. Não é um setor genérico de comércio.",
+      en: "What they share is the airport and the authority that regulates it. Not a generic trade sector.",
     },
   },
   insights: {
     label: { pt: "Insights", en: "Insights" },
-    title: {
-      pt: "Notas da prática",
-      en: "Notes from the practice",
-    },
+    title: { pt: "Notas da prática", en: "Notes from the practice" },
     description: {
-      pt: "Textos da IRIDIA sobre AVSEC e ANAC, habilitação de recintos, licenciamento Anvisa e representação regulatória contínua.",
-      en: "Notes from IRIDIA on AVSEC and ANAC, bonded premises, Anvisa licensing and continuous regulatory representation.",
+      pt: "Notas da IRIDIA sobre representação AVSEC, projetos aeroportuários, recintos e a interlocução com as autoridades.",
+      en: "Notes from IRIDIA on AVSEC representation, airport projects, bonded premises and the interface with the authorities.",
     },
     lead: {
-      pt: "Publicamos quando a interface com o órgão merece uma nota clara. Os textos abaixo são a base editorial do site e podem ser substituídos por novos arquivos em Markdown.",
-      en: "We publish when the interface with the authority deserves a clear note. The pieces below are the site’s editorial base and can be replaced by new Markdown files.",
+      pt: "Publicamos quando a interface com o órgão merece uma nota clara. Os textos podem ser substituídos por novos arquivos em Markdown.",
+      en: "We publish when the interface with the authority deserves a clear note. The pieces can be replaced by new Markdown files.",
     },
   },
   about: {
-    label: { pt: "A firma", en: "The firm" },
+    label: { pt: "Liderança", en: "Leadership" },
     title: {
-      pt: "Quem conduz o mandato",
-      en: "Who conducts the mandate",
+      pt: "Quem conduz o mandato.",
+      en: "Who conducts the mandate.",
     },
     description: {
       pt: "Rafaela Mayumi Takaoka Tashima, fundadora e head de assuntos regulatórios da IRIDIA Consulting. OAB/SP, Ibmec, PUC-SP e FGV. São Paulo e Guarulhos.",
       en: "Rafaela Mayumi Takaoka Tashima, founder and head of regulatory affairs at IRIDIA Consulting. OAB/SP, Ibmec, PUC-SP and FGV. São Paulo and Guarulhos.",
     },
     lead: {
-      pt: "A IRIDIA é uma consultoria regulatória. O trabalho fica com a equipe que abre o mandato — não é transferido depois do diagnóstico.",
-      en: "IRIDIA is a regulatory consultancy. The work stays with the team that opens the mandate — it is not handed on after the diagnosis.",
+      pt: "A IRIDIA é uma prática de uma fundadora. Rafaela Tashima permanece do diagnóstico à interface com a autoridade, ao lado do jurídico e das equipes técnicas do cliente.",
+      en: "IRIDIA is a founder’s practice. Rafaela Tashima stays from diagnosis through the interface with the authority, beside counsel and the client’s technical teams.",
     },
     role: home.founderRole,
     name: "Rafaela Mayumi Takaoka Tashima",
@@ -259,12 +244,12 @@ export const pages = {
       pt: [
         "Advogada inscrita na OAB/SP. Bacharel em Direito pelo Ibmec, com LLM em Direito Tributário pela PUC-SP, LLM em Direito Bancário e Finanças pela FGV e MBA Executivo em Direito Internacional pela FGV.",
         "Experiência executiva liderando assuntos regulatórios em operações aeroportuárias e logísticas internacionais de grande porte no Brasil. Mais de dez anos de atuação em ambientes de alta complexidade — aviação civil, comércio exterior e relações com autoridades brasileiras.",
-        "Na IRIDIA, conduz mandatos em que a mesma equipe sênior permanece da estruturação à representação contínua, com presença em São Paulo e Guarulhos e interface direta com os órgãos federais competentes.",
+        "Na IRIDIA, o mandato não muda de mãos. A fundadora conduz a interface com as autoridades, em português, inglês e espanhol, com presença em São Paulo e Guarulhos, trabalhando com o escritório jurídico, os projetistas e as equipes técnicas de cada cliente.",
       ],
       en: [
         "A lawyer admitted to the OAB/SP. She holds a law degree from Ibmec, an LLM in Tax Law from PUC-SP, an LLM in Banking Law and Finance from FGV, and an Executive MBA in International Law from FGV.",
         "Executive experience leading regulatory affairs in large-scale international airport and logistics operations in Brazil. More than ten years in high-complexity environments — civil aviation, foreign trade and relations with Brazilian authorities.",
-        "At IRIDIA she conducts mandates in which the same senior team stays from structuring through continuous representation, with a presence in São Paulo and Guarulhos and a direct interface with the competent federal authorities.",
+        "At IRIDIA the mandate does not change hands. The founder conducts the interface with the authorities, in Portuguese, English and Spanish, from São Paulo and Guarulhos, working with each client’s law firm, designers and technical teams.",
       ],
     },
     credentials: {
@@ -287,38 +272,38 @@ export const pages = {
     practice: {
       pt: [
         {
-          title: "A mesma equipe",
-          body: "Quem estrutura o mandato é quem o sustenta. Não há transferência entre um time de diagnóstico e um time de protocolo.",
+          title: "A mesma pessoa",
+          body: "Quem abre o mandato é quem fala com a autoridade seis meses depois. Não há um time de diagnóstico e outro de protocolo.",
+        },
+        {
+          title: "Ao lado de quem já está no caso",
+          body: "O jurídico do cliente, os projetistas, as construtoras e as equipes técnicas globais continuam no lugar deles. A IRIDIA entra na camada regulatória.",
         },
         {
           title: "São Paulo e Guarulhos",
-          body: "Presença nas duas praças, e interface com órgãos federais onde a operação exigir atuação fora delas.",
+          body: "Presença nas duas praças, e interface federal onde a operação exigir.",
         },
         {
-          title: "O órgão competente",
-          body: "ANAC, Receita Federal, Anvisa, Vigiagro ou Polícia Federal — a mesa certa, não um contato genérico.",
-        },
-        {
-          title: "Depois da autorização",
-          body: "Exigência, renovação, alteração e fiscalização continuam com quem conhece o dossiê.",
+          title: "Três idiomas",
+          body: "Português, inglês e espanhol, para a matriz e para o órgão.",
         },
       ],
       en: [
         {
-          title: "The same team",
-          body: "The people who structure the mandate are the people who carry it. There is no handoff between a diagnosis team and a filing team.",
+          title: "The same person",
+          body: "The person who opens the mandate is the person who speaks to the authority six months later. There is no diagnosis team and a separate filing team.",
+        },
+        {
+          title: "Beside the people already on the matter",
+          body: "The client’s counsel, the designers, the contractors and the global technical teams stay in their place. IRIDIA takes the regulatory layer.",
         },
         {
           title: "São Paulo and Guarulhos",
-          body: "A presence in both places, and an interface with federal authorities wherever the operation requires work beyond them.",
+          body: "A presence in both places, and a federal interface wherever the operation requires it.",
         },
         {
-          title: "The competent authority",
-          body: "ANAC, the Federal Revenue, Anvisa, Vigiagro or the Federal Police — the right desk, not a generic contact.",
-        },
-        {
-          title: "After the authorisation",
-          body: "Demands, renewal, amendment and inspection stay with the people who know the dossier.",
+          title: "Three languages",
+          body: "Portuguese, English and Spanish, for headquarters and for the authority.",
         },
       ],
     },
@@ -331,8 +316,8 @@ export const pages = {
       en: "Contact IRIDIA Consulting: business@iridiaconsulting.com.br, +55 11 3428-4267, São Paulo and Guarulhos.",
     },
     lead: {
-      pt: "Descreva a operação e a autoridade envolvida. A resposta vem da equipe que conduz o mandato.",
-      en: "Describe the operation and the authority involved. The reply comes from the team that conducts the mandate.",
+      pt: "Descreva a operação e a autoridade. A resposta sai de quem conduz o mandato.",
+      en: "Describe the operation and the authority. The reply comes from the person who conducts the mandate.",
     },
     channels: { pt: "Canais diretos", en: "Direct channels" },
     email: { pt: "E-mail", en: "Email" },
@@ -400,11 +385,15 @@ export const formCopy = {
 
 export const footer = {
   blurb: {
-    pt: "Consultoria regulatória para operações complexas em ambientes altamente regulados no Brasil.",
-    en: "Regulatory consulting for complex operations in highly regulated environments in Brazil.",
+    pt: "Representação AVSEC e assuntos regulatórios da aviação civil no Brasil.",
+    en: "AVSEC representation and civil aviation regulatory affairs in Brazil.",
   },
   practice: { pt: "Atuação", en: "Practice" },
   firm: { pt: "Firma", en: "Firm" },
+  languages: {
+    pt: "Atuação em português, inglês e espanhol.",
+    en: "The work is conducted in Portuguese, English and Spanish.",
+  },
   rights: { pt: "Todos os direitos reservados.", en: "All rights reserved." },
   privacy: { pt: "Privacidade", en: "Privacy" },
   terms: { pt: "Termos de uso", en: "Terms of use" },

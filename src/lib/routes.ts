@@ -14,15 +14,15 @@ export const paths = {
 export type RouteKey = keyof typeof paths;
 
 const serviceSlugs = {
-  avsec: { pt: "aviacao-avsec", en: "aviation-avsec" },
-  customs: { pt: "comercio-exterior-aduana", en: "foreign-trade-customs" },
-  sanitary: {
-    pt: "licenciamento-sanitario-cargas-controladas",
-    en: "sanitary-licensing-controlled-cargo",
+  avsec: { pt: "avsec-controle-qualidade", en: "avsec-quality-control" },
+  infrastructure: {
+    pt: "projetos-infraestrutura-aeroportuaria",
+    en: "airport-projects-infrastructure",
   },
-  representation: {
-    pt: "representacao-regulatoria",
-    en: "regulatory-representation",
+  customs: { pt: "alfandegamento-recintos-courier", en: "bonded-premises-courier" },
+  institutional: {
+    pt: "assuntos-regulatorios-aviacao-civil",
+    en: "civil-aviation-regulatory-affairs",
   },
 } as const;
 

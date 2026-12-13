@@ -7,7 +7,7 @@ export type Authority = { name: string; note: string };
 
 export type ServiceContent = {
   id: ServiceId;
-  agency: L;
+  kicker: L;
   title: L;
   summary: L;
   lead: L;
@@ -21,301 +21,265 @@ export type ServiceContent = {
 export const services: ServiceContent[] = [
   {
     id: "avsec",
-    agency: { pt: "ANAC", en: "ANAC" },
-    title: { pt: "Aviação e AVSEC", en: "Aviation and AVSEC" },
+    kicker: { pt: "01 — Principal", en: "01 — Lead practice" },
+    title: {
+      pt: "AVSEC, controle de qualidade e representação nacional de operadores aéreos",
+      en: "AVSEC, quality control and national representation of air operators",
+    },
     summary: {
-      pt: "Conformidade AVSEC, interface com a ANAC e com operadores aeroportuários, e representação contínua para companhias aéreas internacionais e operadores logísticos.",
-      en: "AVSEC compliance, the interface with ANAC and airport operators, and continuous representation for international airlines and logistics operators.",
+      pt: "Responsável nacional AVSEC para operadores aéreos internacionais. Programas de segurança, controle de qualidade e a interface contínua com a ANAC.",
+      en: "National AVSEC representative for international air operators. Security programmes, quality control and the continuous interface with ANAC.",
     },
     lead: {
-      pt: "Para uma companhia aérea internacional ou um operador logístico, a segurança da aviação civil não é um anexo do contrato de handling. A conformidade AVSEC e a interface com a ANAC e com a administração aeroportuária são condição de operação.",
-      en: "For an international airline or a logistics operator, civil aviation security is not an annex to the handling contract. AVSEC compliance and the interface with ANAC and the airport administration are a condition of operating.",
+      pt: "Para um operador aéreo internacional, a presença no Brasil começa por quem responde por AVSEC. A IRIDIA assume essa função: programas de segurança, controle de qualidade e a representação perante a ANAC, a administração aeroportuária e as comissões de segurança.",
+      en: "For an international air operator, a presence in Brazil starts with who answers for AVSEC. IRIDIA takes that role: security programmes, quality control and representation before ANAC, the airport administration and the security commissions.",
     },
     context: {
       pt: [
-        "A operação chega ao Brasil com um padrão global de segurança e encontra um aeroporto, um modelo de ground handling e um regulamento que não reproduzem o manual da matriz. O ponto de falha costuma estar nessa distância: um procedimento que a matriz aprovou e o aeroporto não reconhece, um responsável sem mandato claro, ou uma conversa com a ANAC que começa quando a malha, a troca de operador ou uma ocorrência já pressionam o prazo.",
-        "A IRIDIA conduz essa frente como mandato regulatório. O trabalho cobre o enquadramento AVSEC da operação, a coerência entre o procedimento escrito e a operação real, e a representação contínua perante a ANAC e os operadores aeroportuários — com a mesma equipe do primeiro protocolo à manutenção.",
+        "A função de responsável nacional não é um nome em um formulário. É quem mantém o PSOA e o PSESCA coerentes com a operação real, quem sustenta os cadastros na ANAC e quem está na sala quando a fiscalização, uma visita técnica ou um incidente pede resposta no prazo.",
+        "O Programa de Controle de Qualidade faz parte desse mandato: auditorias, inspeções, testes AVSEC e planos de ação corretiva. Também entram cibersegurança AVSEC, artigos perigosos, PAV, acessibilidade (PNAE) e a gestão de incidentes críticos. A representação nas Comissões de Segurança Aeroportuária e a preparação para fiscalizações da ANAC, visitas técnicas da TSA e exercícios USAP (ICAO) seguem com a mesma liderança.",
       ],
       en: [
-        "The operation arrives in Brazil with a global security standard and meets an airport, a ground-handling model and a regulation that do not reproduce the headquarters manual. The failure usually sits in that gap: a procedure headquarters approved and the airport does not recognise, a responsible person without a clear mandate, or a conversation with ANAC that starts only when the network, a change of handler or an occurrence is already pressing the deadline.",
-        "IRIDIA runs this as a regulatory mandate. The work covers the AVSEC framing of the operation, the fit between the written procedure and the operation as it actually runs, and continuous representation before ANAC and airport operators — with the same team from the first filing through to maintenance.",
+        "The national responsible-person role is not a name on a form. It is who keeps the PSOA and the PSESCA consistent with the real operation, who maintains the ANAC registrations, and who is in the room when an inspection, a technical visit or an incident needs an answer on time.",
+        "The quality-control programme is part of that mandate: audits, inspections, AVSEC tests and corrective-action plans. AVSEC cybersecurity, dangerous goods, victim assistance (PAV), accessibility (PNAE) and the management of critical incidents sit in the same work. Representation on Airport Security Commissions, and preparation for ANAC inspections, TSA technical visits and USAP exercises (ICAO), stay with the same leadership.",
       ],
     },
-    approachTitle: { pt: "Como conduzimos", en: "How the mandate is run" },
+    approachTitle: { pt: "Como o mandato é conduzido", en: "How the mandate is run" },
     approach: {
       pt: [
-        "Enquadramento AVSEC da operação, inclusive na relação com o operador aeroportuário em que ela de fato acontece.",
-        "Organização do dossiê e dos procedimentos que a autoridade e o aeroporto examinam, alinhados à operação real.",
-        "Interface técnica com a ANAC e com a administração aeroportuária.",
-        "Representação contínua: alteração de malha, troca de operador, auditoria e ocorrência, sem troca de equipe.",
+        "Assunção da função de responsável nacional AVSEC, com mandato claro perante a operação e a ANAC.",
+        "Elaboração e manutenção de PSOA, PSESCA e dos cadastros correspondentes.",
+        "Programa de Controle de Qualidade: auditorias, inspeções, testes e planos de ação.",
+        "Presença em CSAs, fiscalizações, visitas técnicas e na resposta a incidentes críticos.",
       ],
       en: [
-        "AVSEC framing of the operation, including the relationship with the airport operator where it actually takes place.",
-        "A dossier and procedures that the authority and the airport examine, aligned to the real operation.",
-        "Technical interface with ANAC and the airport administration.",
-        "Continuous representation: network changes, a change of handler, audit and occurrence, without a change of team.",
+        "Assumption of the national AVSEC responsible-person role, with a clear mandate toward the operation and ANAC.",
+        "Drafting and maintenance of the PSOA, the PSESCA and the corresponding registrations.",
+        "Quality-control programme: audits, inspections, tests and action plans.",
+        "Presence at security commissions, inspections, technical visits and in the response to critical incidents.",
       ],
     },
     deliverables: {
       pt: [
-        "Diagnóstico de conformidade AVSEC da operação no Brasil.",
-        "Procedimentos coerentes com a operação real e com a interface aeroportuária.",
-        "Condução de protocolos e respostas junto à ANAC.",
-        "Presença contínua no mandato, do aceite inicial à manutenção.",
+        "Representação nacional AVSEC contínua para o operador aéreo.",
+        "Programas de segurança e cadastros na ANAC em ordem.",
+        "Controle de qualidade com registro de testes, achados e correções.",
+        "Interface com a administração aeroportuária e as comissões de segurança.",
       ],
       en: [
-        "An AVSEC compliance diagnosis of the operation in Brazil.",
-        "Procedures consistent with the real operation and the airport interface.",
-        "Conduct of filings and responses with ANAC.",
-        "A continuous presence on the mandate, from initial acceptance through maintenance.",
+        "Continuous national AVSEC representation for the air operator.",
+        "Security programmes and ANAC registrations kept in order.",
+        "Quality control with a record of tests, findings and corrections.",
+        "Interface with the airport administration and the security commissions.",
       ],
     },
     authorities: {
       pt: [
-        {
-          name: "ANAC",
-          note: "Autoridade de aviação civil. Conformidade AVSEC e interface regulatória da operação.",
-        },
-        {
-          name: "Operadores aeroportuários",
-          note: "Interface diária de acesso, inspeção e procedimento no aeroporto em que a operação ocorre.",
-        },
+        { name: "ANAC", note: "Programas de segurança, cadastros, fiscalização e a função de responsável nacional." },
+        { name: "Administração aeroportuária e CSAs", note: "A interface diária da operação e a comissão de segurança do aeroporto." },
+        { name: "TSA e ICAO", note: "Visitas técnicas e preparação no âmbito do USAP, quando a operação as exige." },
       ],
       en: [
-        {
-          name: "ANAC",
-          note: "The civil aviation authority. AVSEC compliance and the regulatory interface of the operation.",
-        },
-        {
-          name: "Airport operators",
-          note: "The daily interface for access, screening and procedure at the airport where the operation runs.",
-        },
+        { name: "ANAC", note: "Security programmes, registrations, inspection and the national responsible-person role." },
+        { name: "Airport administration and security commissions", note: "The daily interface of the operation and the airport security commission." },
+        { name: "TSA and ICAO", note: "Technical visits and preparation under USAP, when the operation requires them." },
+      ],
+    },
+  },
+  {
+    id: "infrastructure",
+    kicker: { pt: "02", en: "02" },
+    title: {
+      pt: "Consultoria regulatória e aduaneira para projetos e infraestrutura aeroportuária",
+      en: "Regulatory and customs consulting for airport projects and infrastructure",
+    },
+    summary: {
+      pt: "Obras e projetos em ambiente aeroportuário — hangares, terminais e áreas alfandegadas — com a regulação acompanhando a planta, não correndo atrás dela.",
+      en: "Works and projects in an airport environment — hangars, terminals and bonded areas — with regulation following the drawing, not chasing it.",
+    },
+    lead: {
+      pt: "Um hangar, um terminal ou uma área alfandegada não se regulariza no fim da obra. AVSEC, controle de acesso, CFTV, biometria, raios-X e o perímetro precisam estar na planta, e a interface com Receita Federal, Polícia Federal e a concessionária precisa existir durante a obra e o comissionamento.",
+      en: "A hangar, a terminal or a bonded area is not regularised at the end of construction. AVSEC, access control, CCTV, biometrics, X-ray and the perimeter have to be in the drawing, and the interface with the Federal Revenue, the Federal Police and the concessionaire has to exist during the works and commissioning.",
+    },
+    context: {
+      pt: [
+        "A IRIDIA acompanha o projeto do ponto de vista regulatório, de AVSEC e aduaneiro. Isso inclui a revisão técnica de plantas — os page-turns — de CFTV, controle de acesso, biometria, raios-X e perímetro, junto a projetistas e construtoras.",
+        "Quando o contrato é de segurança eletrônica ou de obra, o trabalho regulatório entra ao lado do escritório jurídico do cliente. A IRIDIA não substitui o advogado do contrato. Sustenta a camada técnica que a autoridade e a concessionária vão examinar.",
+      ],
+      en: [
+        "IRIDIA follows the project from the regulatory, AVSEC and customs point of view. That includes technical review of drawings — the page-turns — for CCTV, access control, biometrics, X-ray and perimeter, with the designers and the contractors.",
+        "When the contract is for electronic security or for the works, the regulatory work sits beside the client’s law firm. IRIDIA does not replace counsel on the contract. It carries the technical layer the authority and the concessionaire will examine.",
+      ],
+    },
+    approachTitle: { pt: "Como o mandato é conduzido", en: "How the mandate is run" },
+    approach: {
+      pt: [
+        "Leitura regulatória do projeto: hangar, terminal, área alfandegada ou perímetro.",
+        "Page-turns com projetistas e construtoras sobre CFTV, acesso, biometria, raios-X e perímetro.",
+        "Interface com Receita Federal, Polícia Federal e a concessionária durante a obra e o comissionamento.",
+        "Apoio técnico aos contratos, em conjunto com o escritório jurídico do cliente.",
+      ],
+      en: [
+        "A regulatory reading of the project: hangar, terminal, bonded area or perimeter.",
+        "Page-turns with designers and contractors on CCTV, access, biometrics, X-ray and perimeter.",
+        "Interface with the Federal Revenue, the Federal Police and the concessionaire during the works and commissioning.",
+        "Technical support to the contracts, together with the client’s law firm.",
+      ],
+    },
+    deliverables: {
+      pt: [
+        "Projeto lido contra AVSEC e contra a exigência aduaneira, antes do concreto.",
+        "Plantas de segurança revisadas com quem desenha e com quem constrói.",
+        "Comissionamento acompanhado junto às autoridades e à concessionária.",
+        "Camada técnica alinhada ao contrato que o jurídico conduz.",
+      ],
+      en: [
+        "The project read against AVSEC and the customs requirement, before the concrete.",
+        "Security drawings reviewed with the people who design and the people who build.",
+        "Commissioning followed with the authorities and the concessionaire.",
+        "A technical layer aligned to the contract counsel is running.",
+      ],
+    },
+    authorities: {
+      pt: [
+        { name: "Receita Federal", note: "Áreas alfandegadas e o controle que a obra precisa prever." },
+        { name: "Polícia Federal", note: "A interface de segurança durante a obra e a operação que ela entrega." },
+        { name: "Concessionária aeroportuária", note: "Aprovação de projeto, acesso ao sítio e comissionamento." },
+      ],
+      en: [
+        { name: "Federal Revenue", note: "Bonded areas and the control the works need to provide for." },
+        { name: "Federal Police", note: "The security interface during construction and the operation it hands over." },
+        { name: "Airport concessionaire", note: "Design approval, site access and commissioning." },
       ],
     },
   },
   {
     id: "customs",
-    agency: { pt: "Receita Federal", en: "Federal Revenue" },
+    kicker: { pt: "03", en: "03" },
     title: {
-      pt: "Comércio exterior e regimes aduaneiros",
-      en: "Foreign trade and customs regimes",
+      pt: "Alfandegamento, recintos especiais, operações courier e integrações regulatórias",
+      en: "Bonding, special premises, courier operations and regulatory integrations",
     },
     summary: {
-      pt: "Alfandegamento e habilitação de recintos, conformidade aduaneira e operações de courier e e-commerce cross-border.",
-      en: "Bonded premises and customs licensing, customs compliance, and courier and cross-border e-commerce operations.",
+      pt: "Habilitação de recintos e operações courier, com a camada técnica das integrações — API Recintos, CCT, CFTV — e a articulação com os órgãos anuentes.",
+      en: "Licensing of premises and courier operations, with the technical layer of the integrations — Recintos API, CCT, CCTV — and coordination with the intervening authorities.",
     },
     lead: {
-      pt: "Habilitar um recinto e alfandegá-lo é um ato da Receita Federal, não uma etiqueta sobre um galpão. No courier e no e-commerce cross-border, a lógica de conformidade é outra — e misturar as duas é uma causa frequente de atraso.",
-      en: "Licensing a premises and bringing it under customs control is an act of the Federal Revenue, not a label on a warehouse. Courier and cross-border e-commerce follow a different compliance logic — and mixing the two is a frequent cause of delay.",
+      pt: "Habilitar um recinto ou uma operação courier é um ato da Receita Federal, e a conformidade não termina no ADE. A operação precisa da integração que o controle pede, e dos órgãos anuentes que a carga de fato aciona.",
+      en: "Licensing a premises or a courier operation is an act of the Federal Revenue, and compliance does not end at the executive declaratory act. The operation needs the integration the control requires, and the intervening authorities the cargo actually triggers.",
     },
     context: {
       pt: [
-        "O recinto alfandegado existe para que o controle aduaneiro aconteça dentro da instalação, com responsabilidade do permissionário sobre acesso, sistemas, guarda e movimentação. A habilitação examina condição física, segurança, controle e capacidade de responder à Receita Federal. Tratar isso como um registro formal, desligado da operação que vai ocupar o recinto, é o caminho mais curto para uma exigência no meio do processo.",
-        "Courier e e-commerce cross-border acrescentam outro desenho: volume alto, valor unitário baixo e um modelo de conformidade próprio, distinto do despacho de uma importação clássica. A IRIDIA separa essas frentes, estrutura a que a operação de fato precisa e conduz a interface com a Receita Federal até a habilitação e, depois dela, na manutenção.",
+        "A IRIDIA estrutura a habilitação e a conformidade contínua de recintos alfandegados e de operações courier. A camada técnica — API Recintos, CCT, CFTV e verificação física remota — faz parte do desenho, não de um anexo de TI.",
+        "Quando a carga ou o sítio exigem, entra a articulação com Vigiagro, Corpo de Bombeiros (AVCB) e Anvisa. Condomínios logísticos, garantias e seguros aduaneiros são tratados como parte da estrutura, no tamanho que a operação pede. Esta frente é sólida. Não é o centro de tudo o que a IRIDIA faz.",
       ],
       en: [
-        "A bonded premises exists so that customs control happens inside the facility, with the authorised operator responsible for access, systems, custody and movement. The licence looks at physical condition, security, control and the ability to answer the Federal Revenue. Treating it as a formal registration, detached from the operation that will occupy the site, is the shortest path to a demand in the middle of the process.",
-        "Courier and cross-border e-commerce add another design: high volume, low unit value and a compliance model of their own, distinct from a classic import clearance. IRIDIA separates those fronts, structures the one the operation actually needs, and runs the interface with the Federal Revenue through to the licence and, after it, through maintenance.",
+        "IRIDIA structures the licensing and the ongoing compliance of bonded premises and courier operations. The technical layer — Recintos API, CCT, CCTV and remote physical verification — is part of the design, not an IT annex.",
+        "When the cargo or the site requires it, coordination with Vigiagro, the fire service (AVCB) and Anvisa comes in. Logistics condominiums, guarantees and customs bonds are treated as part of the structure, at the scale the operation needs. This front is substantial. It is not the centre of everything IRIDIA does.",
       ],
     },
-    approachTitle: { pt: "Como conduzimos", en: "How the mandate is run" },
+    approachTitle: { pt: "Como o mandato é conduzido", en: "How the mandate is run" },
     approach: {
       pt: [
-        "Leitura da operação: recinto, fluxo aduaneiro, courier ou e-commerce cross-border — e o que cada um exige da Receita Federal.",
-        "Preparação do pedido de habilitação e de alfandegamento com o dossiê que o processo de fato pede.",
-        "Conformidade aduaneira da rotina: controle, responsabilidade do permissionário e resposta a exigência.",
-        "Interface direta com a Receita Federal, do protocolo à manutenção da autorização.",
+        "Estruturação da habilitação do recinto ou da operação courier perante a Receita Federal.",
+        "Conformidade contínua depois do ADE, com o dossiê que a fiscalização reabre.",
+        "Integrações regulatórias: API Recintos, CCT, CFTV e verificação física remota.",
+        "Articulação com órgãos anuentes, condomínio logístico, garantias e seguros, quando a operação os exige.",
       ],
       en: [
-        "A reading of the operation: bonded premises, a customs flow, courier or cross-border e-commerce — and what each one requires of the Federal Revenue.",
-        "Preparation of the licensing and bonding application with the dossier the process actually asks for.",
-        "Customs compliance of the routine: control, the authorised operator’s responsibility and answers to demands.",
-        "A direct interface with the Federal Revenue, from filing through maintenance of the authorisation.",
+        "Structuring the licence of the premises or the courier operation before the Federal Revenue.",
+        "Ongoing compliance after the authorisation, with the dossier an inspection reopens.",
+        "Regulatory integrations: Recintos API, CCT, CCTV and remote physical verification.",
+        "Coordination with intervening authorities, the logistics condominium, guarantees and insurance, when the operation requires them.",
       ],
     },
     deliverables: {
       pt: [
-        "Habilitação e alfandegamento de recintos.",
-        "Conformidade aduaneira desenhada para a operação real.",
-        "Estruturação de fluxos de courier e de e-commerce cross-border.",
-        "Interface direta com a Receita Federal.",
+        "Recinto ou operação courier habilitados, com conformidade que se mantém.",
+        "Integrações regulatórias desenhadas para o controle real.",
+        "Órgãos anuentes identificados e acionados no ponto certo.",
+        "Garantias e seguros aduaneiros tratados junto da estrutura, não depois do problema.",
       ],
       en: [
-        "Licensing and bonding of premises.",
-        "Customs compliance designed for the real operation.",
-        "Structuring of courier and cross-border e-commerce flows.",
-        "A direct interface with the Federal Revenue.",
+        "A premises or courier operation licensed, with compliance that holds.",
+        "Regulatory integrations designed for the actual control.",
+        "Intervening authorities identified and engaged at the right point.",
+        "Guarantees and customs insurance handled with the structure, not after the problem.",
       ],
     },
     authorities: {
       pt: [
-        {
-          name: "Receita Federal do Brasil",
-          note: "Habilitação de recintos, alfandegamento, controle aduaneiro e regimes aplicáveis à operação.",
-        },
+        { name: "Receita Federal", note: "Habilitação, ADE e o controle contínuo do recinto ou da remessa." },
+        { name: "Vigiagro, Corpo de Bombeiros e Anvisa", note: "Quando a carga, o sítio ou a atividade os aciona. Não como um pacote genérico." },
       ],
       en: [
-        {
-          name: "Federal Revenue of Brazil",
-          note: "Premises licensing, bonding, customs control and the regimes that apply to the operation.",
-        },
+        { name: "Federal Revenue", note: "Licensing and the ongoing control of the premises or the consignment." },
+        { name: "Vigiagro, the fire service and Anvisa", note: "When the cargo, the site or the activity triggers them. Not as a generic package." },
       ],
     },
   },
   {
-    id: "sanitary",
-    agency: {
-      pt: "Anvisa, Vigiagro e Polícia Federal",
-      en: "Anvisa, Vigiagro and the Federal Police",
-    },
+    id: "institutional",
+    kicker: { pt: "04", en: "04" },
     title: {
-      pt: "Licenciamento sanitário e cargas controladas",
-      en: "Sanitary licensing and controlled cargo",
+      pt: "Assuntos regulatórios da aviação civil e interlocução institucional",
+      en: "Civil aviation regulatory affairs and institutional interface",
     },
     summary: {
-      pt: "Autorizações de funcionamento, e licenciamento para armazenagem e movimentação de cosméticos, higiene, produtos regulados e cargas sensíveis.",
-      en: "Operating authorisations, and licensing for the storage and movement of cosmetics, hygiene products, regulated goods and sensitive cargo.",
+      pt: "A relação contínua com ANAC, Receita Federal, Polícia Federal, TSA, ICAO e concessionárias. Monitoramento normativo e atendimento em português, inglês e espanhol.",
+      en: "The continuous relationship with ANAC, the Federal Revenue, the Federal Police, TSA, ICAO and concessionaires. Regulatory monitoring, in Portuguese, English and Spanish.",
     },
     lead: {
-      pt: "Armazenar cosmético, produto de higiene ou carga sensível não é, por si, uma atividade indiferente ao regulador. A pergunta certa é qual atividade dispara qual autorização — Anvisa, Vigiagro ou Polícia Federal — e não qual pacote genérico protocolar em algum órgão.",
-      en: "Storing a cosmetic, a hygiene product or sensitive cargo is not, by itself, an activity the regulator can ignore. The right question is which activity triggers which authorisation — Anvisa, Vigiagro or the Federal Police — rather than which generic package to file with some agency.",
+      pt: "A autorização e o programa não encerram a relação com o órgão. Consulta pública, mudança de norma, exigência e fiscalização voltam para quem já conhece o dossiê — e para quem fala a língua em que a matriz e a autoridade precisam ser traduzidas uma para a outra.",
+      en: "The authorisation and the programme do not end the relationship with the authority. A public consultation, a change in the rules, a demand and an inspection come back to the person who already knows the dossier — and who speaks the language in which headquarters and the authority need to be translated for each other.",
     },
     context: {
       pt: [
-        "A Autorização de Funcionamento de Empresa (AFE) entra quando a atividade exercida está no campo da Anvisa: armazenar, distribuir ou movimentar cosméticos, produtos de higiene e outros produtos regulados, conforme o enquadramento daquela atividade. Um operador logístico deixa de ser “apenas um galpão” no momento em que a atividade praticada cai nesse campo. O licenciamento acompanha a atividade, não o rótulo comercial da empresa.",
-        "Vigiagro, do Ministério da Agricultura, entra na carga de interesse agropecuário na fronteira. A Polícia Federal entra nos produtos e cargas sujeitos ao seu controle. Uma mesma instalação, e às vezes uma mesma remessa, pode tocar mais de uma dessas autoridades. A IRIDIA mapeia o gatilho de cada uma, estrutura a AFE e os licenciamentos cabíveis e conduz a interface com o órgão competente — sem tratar três controles distintos como um único carimbo.",
+        "A IRIDIA mantém o relacionamento técnico-regulatório com ANAC, Receita Federal, Polícia Federal (DEAIN), TSA, ICAO e as concessionárias aeroportuárias. O monitoramento normativo e as consultas públicas entram nessa rotina, lidos contra a operação concreta.",
+        "O atendimento é em português, inglês e espanhol. A atuação é integrada ao escritório jurídico do cliente e às equipes globais de compliance: a IRIDIA é a presença regulatória no Brasil, não um segundo departamento jurídico.",
       ],
       en: [
-        "The company operating authorisation (AFE) applies when the activity sits in Anvisa’s field: storing, distributing or moving cosmetics, hygiene products and other regulated goods, according to how that activity is classified. A logistics operator stops being “just a warehouse” the moment the activity it actually performs falls in that field. The licence follows the activity, not the company’s commercial label.",
-        "Vigiagro, within the Ministry of Agriculture, comes in for cargo of agricultural interest at the border. The Federal Police comes in for products and cargo under its control. One facility, and sometimes one shipment, can touch more than one of these authorities. IRIDIA maps the trigger for each, structures the AFE and the licences that apply, and runs the interface with the competent authority — without treating three distinct controls as a single stamp.",
+        "IRIDIA holds the technical-regulatory relationship with ANAC, the Federal Revenue, the Federal Police (DEAIN), TSA, ICAO and the airport concessionaires. Regulatory monitoring and public consultations sit in that routine, read against the concrete operation.",
+        "The work is done in Portuguese, English and Spanish. It is integrated with the client’s law firm and with global compliance teams: IRIDIA is the regulatory presence in Brazil, not a second legal department.",
       ],
     },
-    approachTitle: { pt: "Como conduzimos", en: "How the mandate is run" },
+    approachTitle: { pt: "Como o mandato é conduzido", en: "How the mandate is run" },
     approach: {
       pt: [
-        "Enquadramento da atividade: o que se armazena, o que se movimenta e qual autoridade essa atividade aciona.",
-        "Estruturação de AFE e do licenciamento Anvisa para armazenagem e movimentação de produtos regulados.",
-        "Separação objetiva do que cabe à Anvisa, ao Vigiagro e à Polícia Federal.",
-        "Interface com o órgão competente até a autorização e na manutenção dela.",
+        "Interface contínua com o órgão competente, pela mesma liderança que abriu o mandato.",
+        "Monitoramento do que muda na norma e do efeito sobre a operação já autorizada.",
+        "Atendimento em português, inglês e espanhol, para a matriz e para a autoridade.",
+        "Trabalho ao lado do jurídico e das equipes globais de compliance, sem duplicar o escritório.",
       ],
       en: [
-        "Framing of the activity: what is stored, what is moved, and which authority that activity triggers.",
-        "Structuring of the AFE and Anvisa licensing for storage and movement of regulated products.",
-        "A clear separation of what belongs to Anvisa, to Vigiagro and to the Federal Police.",
-        "Interface with the competent authority through to the authorisation and its maintenance.",
+        "A continuous interface with the competent authority, by the same leadership that opened the mandate.",
+        "Monitoring of what changes in the rules and of the effect on an operation already authorised.",
+        "Work in Portuguese, English and Spanish, for headquarters and for the authority.",
+        "Work beside counsel and global compliance teams, without duplicating the law firm.",
       ],
     },
     deliverables: {
       pt: [
-        "Estruturação de AFE e do licenciamento sanitário aplicável.",
-        "Licenciamento para armazenagem e movimentação de cosméticos, higiene e produtos regulados.",
-        "Mapa de cargas sensíveis e da autoridade que controla cada uma.",
-        "Interface direta com Anvisa, Vigiagro e Polícia Federal, conforme o caso.",
+        "Uma interlocução estável com as autoridades da aviação civil e da fronteira.",
+        "Leitura de consultas públicas e de mudanças normativas contra o dossiê real.",
+        "Ponte de idioma entre a operação global e o órgão brasileiro.",
+        "Presença que o jurídico do cliente usa, em vez de substituir.",
       ],
       en: [
-        "Structuring of the AFE and the applicable sanitary licence.",
-        "Licensing for storage and movement of cosmetics, hygiene products and regulated goods.",
-        "A map of sensitive cargo and of the authority that controls each kind.",
-        "A direct interface with Anvisa, Vigiagro and the Federal Police, as the case requires.",
+        "A stable interface with the civil-aviation and border authorities.",
+        "A reading of public consultations and regulatory changes against the real dossier.",
+        "A language bridge between the global operation and the Brazilian authority.",
+        "A presence the client’s counsel uses, rather than replaces.",
       ],
     },
     authorities: {
       pt: [
-        {
-          name: "Anvisa",
-          note: "Autorização de funcionamento e licenciamento para atividades com produtos regulados, inclusive cosméticos e higiene.",
-        },
-        {
-          name: "Vigiagro",
-          note: "Controle de cargas de interesse agropecuário na fronteira, no âmbito do Ministério da Agricultura.",
-        },
-        {
-          name: "Polícia Federal",
-          note: "Produtos e cargas sujeitos ao controle da Polícia Federal.",
-        },
+        { name: "ANAC, Receita Federal e Polícia Federal (DEAIN)", note: "A mesa federal que a operação de aviação e de carga de fato aciona." },
+        { name: "TSA, ICAO e concessionárias", note: "Quando o padrão internacional ou o aeroporto entram na mesma questão." },
       ],
       en: [
-        {
-          name: "Anvisa",
-          note: "Operating authorisation and licensing for activities with regulated products, including cosmetics and hygiene products.",
-        },
-        {
-          name: "Vigiagro",
-          note: "Control of cargo of agricultural interest at the border, within the Ministry of Agriculture.",
-        },
-        {
-          name: "Federal Police",
-          note: "Products and cargo subject to Federal Police control.",
-        },
-      ],
-    },
-  },
-  {
-    id: "representation",
-    agency: { pt: "Órgãos reguladores", en: "Regulatory authorities" },
-    title: {
-      pt: "Representação regulatória contínua",
-      en: "Continuous regulatory representation",
-    },
-    summary: {
-      pt: "Presença técnica contínua junto aos órgãos reguladores, para empresas internacionais e nacionais, com a mesma equipe sênior do início ao fim.",
-      en: "A continuous technical presence with the regulatory authorities, for international and Brazilian companies, with the same senior team from start to finish.",
-    },
-    lead: {
-      pt: "A autorização não encerra a relação com o órgão. Ela abre uma rotina de manutenção, exigência, renovação e fiscalização. Quem protocolou o pedido inicial raramente é, em outras firmas, quem recebe a fiscalização dois anos depois. O mandato da IRIDIA é o inverso disso.",
-      en: "The authorisation does not end the relationship with the authority. It opens a routine of maintenance, demands, renewal and inspection. In many firms, the person who filed the first application is rarely the person who receives the inspection two years later. An IRIDIA mandate is the opposite of that.",
-    },
-    context: {
-      pt: [
-        "Empresas internacionais e nacionais que operam em ambiente regulado precisam de alguém que já conhece o dossiê quando o órgão volta a falar. Relação institucional, aqui, não é um evento e não é um cartão. É presença técnica: a mesma equipe sênior que estruturou o mandato responde, acompanha e sustenta a interface.",
-        "Essa frente atravessa as outras três. AVSEC, recinto alfandegado e licenciamento sanitário pedem, todos, uma representação que continue depois da primeira autorização. A IRIDIA a conduz como parte do mandato, não como um relatório entregue na saída.",
-      ],
-      en: [
-        "International and Brazilian companies that operate in a regulated environment need someone who already knows the dossier when the authority speaks again. Institutional relations, here, are not an event and not a calling card. They are a technical presence: the same senior team that structured the mandate answers, follows and holds the interface.",
-        "This front runs through the other three. AVSEC, a bonded premises and sanitary licensing all require representation that continues after the first authorisation. IRIDIA runs it as part of the mandate, not as a report handed over on the way out.",
-      ],
-    },
-    approachTitle: { pt: "Como conduzimos", en: "How the mandate is run" },
-    approach: {
-      pt: [
-        "Uma equipe sênior permanece do diagnóstico à manutenção. Não há passagem de bastão depois do protocolo.",
-        "Presença técnica junto ao órgão competente, em São Paulo, em Guarulhos e na interface federal que a operação exigir.",
-        "Acompanhamento de exigência, renovação, alteração de operação e fiscalização com o histórico do mandato intacto.",
-        "Leitura do que muda na norma e do que isso faz, em concreto, com a autorização já obtida.",
-      ],
-      en: [
-        "One senior team stays from diagnosis through maintenance. There is no handover after the filing.",
-        "A technical presence with the competent authority, in São Paulo, in Guarulhos and on the federal interface the operation requires.",
-        "Follow-up of demands, renewal, changes to the operation and inspection, with the mandate’s history intact.",
-        "A reading of what changes in the rules and of what that does, in practice, to an authorisation already held.",
-      ],
-    },
-    deliverables: {
-      pt: [
-        "Representação regulatória contínua, com a equipe que iniciou o mandato.",
-        "Interface direta com os órgãos federais competentes.",
-        "Resposta a exigência e condução de renovação e de alteração.",
-        "Memória do mandato preservada — o dossiê não recomeça a cada contato.",
-      ],
-      en: [
-        "Continuous regulatory representation, with the team that opened the mandate.",
-        "A direct interface with the competent federal authorities.",
-        "Answers to demands and the conduct of renewal and amendment.",
-        "The memory of the mandate kept intact — the dossier does not restart at every contact.",
-      ],
-    },
-    authorities: {
-      pt: [
-        {
-          name: "ANAC, Receita Federal, Anvisa, Vigiagro e Polícia Federal",
-          note: "A representação segue o órgão que a operação de fato aciona. A equipe não muda quando o assunto muda de mesa.",
-        },
-      ],
-      en: [
-        {
-          name: "ANAC, the Federal Revenue, Anvisa, Vigiagro and the Federal Police",
-          note: "Representation follows the authority the operation actually triggers. The team does not change when the matter changes desks.",
-        },
+        { name: "ANAC, the Federal Revenue and the Federal Police (DEAIN)", note: "The federal desk the aviation and cargo operation actually triggers." },
+        { name: "TSA, ICAO and concessionaires", note: "When the international standard or the airport enter the same question." },
       ],
     },
   },
@@ -326,27 +290,3 @@ export function getService(id: ServiceId) {
   if (!service) throw new Error(`Unknown service: ${id}`);
   return service;
 }
-
-export const corporate = {
-  kicker: { pt: "Quando a operação exige", en: "When the operation requires it" },
-  title: {
-    pt: "Estruturação societária e representação legal",
-    en: "Corporate structuring and legal representation",
-  },
-  body: {
-    pt: "Há operações em que a frente regulatória depende de uma estrutura no Brasil e de quem responda perante as autoridades. Quando esse é o caso, a IRIDIA conduz a estruturação societária e a representação legal como capacidade complementar — a serviço do mandato regulatório, nunca como ponto de partida.",
-    en: "Some operations need a structure in Brazil, and someone who answers to the authorities, before the regulatory work can stand. When that is the case, IRIDIA handles corporate structuring and legal representation as a complementary capability — in the service of the regulatory mandate, never as its starting point.",
-  },
-  points: {
-    pt: [
-      "Estrutura societária exigida pela operação no Brasil.",
-      "Representação perante as autoridades, quando o mandato regulatório depende dela.",
-      "Manutenção das obrigações que sustentam essa estrutura.",
-    ],
-    en: [
-      "The corporate structure the operation in Brazil requires.",
-      "Representation before the authorities, when the regulatory mandate depends on it.",
-      "Maintenance of the obligations that keep that structure standing.",
-    ],
-  },
-};
