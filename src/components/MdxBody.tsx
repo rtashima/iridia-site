@@ -28,7 +28,11 @@ export function MdxBody({ source }: { source: string }) {
     <div className="prose prose-neutral max-w-none prose-headings:font-medium prose-headings:tracking-tight prose-p:leading-relaxed prose-li:leading-relaxed prose-a:text-royal">
       <MDXRemote
         source={source}
-        options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
+        options={{
+          // Authored Markdown only. v6 blocks JS expressions unless this is turned off.
+          blockJS: true,
+          mdxOptions: { remarkPlugins: [remarkGfm] },
+        }}
         components={{ a: Anchor }}
       />
     </div>
