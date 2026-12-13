@@ -21,18 +21,18 @@ export type ServiceContent = {
 export const services: ServiceContent[] = [
   {
     id: "avsec",
-    kicker: { pt: "01 — Principal", en: "01 — Lead practice" },
+    kicker: { pt: "01", en: "01" },
     title: {
-      pt: "AVSEC, controle de qualidade e representação nacional de operadores aéreos",
-      en: "AVSEC, quality control and national representation of air operators",
+      pt: "Operações aeronáuticas, AVSEC e representação nacional",
+      en: "Aeronautical operations, AVSEC and national representation",
     },
     summary: {
       pt: "Responsável nacional AVSEC para operadores aéreos internacionais. Programas de segurança, controle de qualidade e a interface contínua com a ANAC.",
       en: "National AVSEC representative for international air operators. Security programmes, quality control and the continuous interface with ANAC.",
     },
     lead: {
-      pt: "Para um operador aéreo internacional, a presença no Brasil começa por quem responde por AVSEC. A IRIDIA assume essa função: programas de segurança, controle de qualidade e a representação perante a ANAC, a administração aeroportuária e as comissões de segurança.",
-      en: "For an international air operator, a presence in Brazil starts with who answers for AVSEC. IRIDIA takes that role: security programmes, quality control and representation before ANAC, the airport administration and the security commissions.",
+      pt: "Uma das quatro frentes: a representação nacional de operadores aéreos. Programas de segurança, controle de qualidade e a interface com a ANAC, a administração aeroportuária e as comissões de segurança — conduzidas dentro da mesma regulação, não como uma especialidade isolada.",
+      en: "One of four fronts: national representation of air operators. Security programmes, quality control and the interface with ANAC, the airport administration and the security commissions — run inside the same regulation, not as an isolated specialism.",
     },
     context: {
       pt: [
@@ -90,8 +90,8 @@ export const services: ServiceContent[] = [
     id: "infrastructure",
     kicker: { pt: "02", en: "02" },
     title: {
-      pt: "Consultoria regulatória e aduaneira para projetos e infraestrutura aeroportuária",
-      en: "Regulatory and customs consulting for airport projects and infrastructure",
+      pt: "Projetos e infraestrutura em ambientes regulados",
+      en: "Projects and infrastructure in regulated environments",
     },
     summary: {
       pt: "Obras e projetos em ambiente aeroportuário — hangares, terminais e áreas alfandegadas — com a regulação acompanhando a planta, não correndo atrás dela.",
@@ -157,8 +157,8 @@ export const services: ServiceContent[] = [
     id: "customs",
     kicker: { pt: "03", en: "03" },
     title: {
-      pt: "Alfandegamento, recintos especiais, operações courier e integrações regulatórias",
-      en: "Bonding, special premises, courier operations and regulatory integrations",
+      pt: "Alfandegamento, recintos especiais e operações cross-border",
+      en: "Bonding, special premises and cross-border operations",
     },
     summary: {
       pt: "Habilitação de recintos e operações courier, com a camada técnica das integrações — API Recintos, CCT, CFTV — e a articulação com os órgãos anuentes.",
@@ -222,8 +222,8 @@ export const services: ServiceContent[] = [
     id: "institutional",
     kicker: { pt: "04", en: "04" },
     title: {
-      pt: "Assuntos regulatórios da aviação civil e interlocução institucional",
-      en: "Civil aviation regulatory affairs and institutional interface",
+      pt: "Assuntos regulatórios, governança normativa e interlocução institucional",
+      en: "Regulatory affairs, normative governance and institutional interface",
     },
     summary: {
       pt: "A relação contínua com ANAC, Receita Federal, Polícia Federal, TSA, ICAO e concessionárias. Monitoramento normativo e atendimento em português, inglês e espanhol.",

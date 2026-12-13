@@ -93,6 +93,6 @@ Replace the four starter notes by editing or swapping those files. There is no G
 | `/privacidade` | `/en/privacy` |
 | `/termos` | `/en/terms` |
 
-The four practices are AVSEC and national representation of air operators, airport projects and infrastructure, bonding and courier, and civil-aviation regulatory affairs.
+The firm is positioned as integrated regulatory advisory for complex operations in Brazil. The four equal practices are aeronautical operations and AVSEC, regulated infrastructure, bonding and cross-border, and institutional regulatory affairs.
 
 `/amigo-secreto` still serves the existing family page, with `noindex`. It is outside the consulting navigation.

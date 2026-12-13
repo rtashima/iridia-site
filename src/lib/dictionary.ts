@@ -54,28 +54,28 @@ export const topics: { id: TopicId; label: L }[] = [
   {
     id: "avsec",
     label: {
-      pt: "AVSEC e representação de operadores aéreos",
-      en: "AVSEC and air-operator representation",
+      pt: "Operações aeronáuticas, AVSEC e representação nacional",
+      en: "Aeronautical operations, AVSEC and national representation",
     },
   },
   {
     id: "infrastructure",
     label: {
-      pt: "Projetos e infraestrutura aeroportuária",
-      en: "Airport projects and infrastructure",
+      pt: "Projetos e infraestrutura em ambientes regulados",
+      en: "Projects and infrastructure in regulated environments",
     },
   },
   {
     id: "customs",
     label: {
-      pt: "Alfandegamento, recintos e courier",
-      en: "Bonding, premises and courier",
+      pt: "Alfandegamento, recintos e cross-border",
+      en: "Bonding, special premises and cross-border",
     },
   },
   {
     id: "institutional",
     label: {
-      pt: "Assuntos regulatórios e interlocução",
+      pt: "Assuntos regulatórios e interlocução institucional",
       en: "Regulatory affairs and institutional interface",
     },
   },
@@ -88,20 +88,20 @@ export function topicLabel(id: TopicId, locale: Locale) {
 
 export const home = {
   title: {
-    pt: "IRIDIA Consulting — Representação AVSEC e assuntos regulatórios da aviação no Brasil",
-    en: "IRIDIA Consulting — AVSEC representation and aviation regulatory affairs in Brazil",
+    pt: "IRIDIA Consulting — Consultoria regulatória para operações complexas no Brasil",
+    en: "IRIDIA Consulting — Regulatory advisory for complex operations in Brazil",
   },
   description: {
-    pt: "Representação nacional AVSEC, controle de qualidade e assuntos regulatórios para operadores aéreos e projetos aeroportuários no Brasil. ANAC, Receita Federal, Polícia Federal e concessionárias.",
-    en: "National AVSEC representation, quality control and regulatory affairs for air operators and airport projects in Brazil. ANAC, the Federal Revenue, the Federal Police and concessionaires.",
+    pt: "Regulação integrada para operações complexas e altamente reguladas no Brasil: aviação civil, infraestrutura, operações alfandegadas e interlocução contínua com autoridades federais.",
+    en: "Integrated regulatory advisory for complex, highly regulated operations in Brazil: civil aviation, infrastructure, bonded operations and a continuous interface with federal authorities.",
   },
   h1: {
-    pt: "A representação AVSEC que operadores aéreos internacionais precisam no Brasil.",
-    en: "The AVSEC representation international air operators need in Brazil.",
+    pt: "Regulação integrada para operações complexas no Brasil.",
+    en: "Integrated regulatory advisory for complex operations in Brazil.",
   },
   lead: {
-    pt: "Controle de qualidade, programas de segurança e a interface com ANAC, Receita Federal, Polícia Federal e concessionárias. Liderança sênior, do diagnóstico à autoridade.",
-    en: "Quality control, security programmes and the interface with ANAC, the Federal Revenue, the Federal Police and concessionaires. Senior leadership, from diagnosis to the authority.",
+    pt: "Enquanto consultorias tradicionais atuam em silos técnicos, a IRIDIA conduz a regulação de ponta a ponta — integrando aviação civil, infraestrutura aeroportuária, operações alfandegadas e interlocução contínua com autoridades federais.",
+    en: "Where traditional consultancies work in technical silos, IRIDIA runs regulation end to end — joining civil aviation, airport infrastructure, bonded operations and a continuous interface with federal authorities.",
   },
   secondary: { pt: "Ver a atuação", en: "See the practice" },
   domainsLabel: { pt: "Atuação", en: "Practice" },
@@ -143,42 +143,42 @@ export const home = {
 export const sectors = [
   {
     title: {
-      pt: "Operadores aéreos internacionais",
-      en: "International air operators",
+      pt: "Operações aeronáuticas",
+      en: "Aeronautical operations",
     },
     body: {
-      pt: "Operações regulares e novas rotas que precisam de responsável nacional AVSEC, programas de segurança e uma interface estável com a ANAC e o aeroporto.",
-      en: "Scheduled operations and new routes that need a national AVSEC representative, security programmes and a stable interface with ANAC and the airport.",
+      pt: "Operadores aéreos cuja presença no Brasil pede representação nacional, programas de segurança e interface com a ANAC — uma frente da regulação, conduzida junto com as outras.",
+      en: "Air operators whose presence in Brazil requires national representation, security programmes and an interface with ANAC — one regulatory front, run together with the others.",
     },
   },
   {
     title: {
-      pt: "Projetos, hangares e infraestrutura",
-      en: "Projects, hangars and infrastructure",
+      pt: "Projetos e infraestrutura regulada",
+      en: "Projects and regulated infrastructure",
     },
     body: {
-      pt: "Obras em ambiente aeroportuário — hangares de manutenção, terminais e áreas alfandegadas — em que a planta e a autoridade precisam andar juntas.",
-      en: "Works in an airport environment — maintenance hangars, terminals and bonded areas — where the drawing and the authority have to move together.",
+      pt: "Aeroportos, hangares, terminais e áreas alfandegadas, em que a planta, a obra e a autoridade precisam andar juntas.",
+      en: "Airports, hangars, terminals and bonded areas, where the drawing, the works and the authority have to move together.",
     },
   },
   {
     title: {
-      pt: "Recintos alfandegados e courier",
-      en: "Bonded premises and courier",
+      pt: "Alfandegamento e cross-border",
+      en: "Bonding and cross-border",
     },
     body: {
-      pt: "Recintos especiais e operações de remessa que dependem de habilitação, integração regulatória e conformidade contínua perante a Receita Federal.",
-      en: "Special premises and consignment operations that depend on licensing, regulatory integration and ongoing compliance before the Federal Revenue.",
+      pt: "Recintos especiais e operações transfronteiriças que dependem de habilitação, integração regulatória e conformidade contínua perante a Receita Federal.",
+      en: "Special premises and cross-border operations that depend on licensing, regulatory integration and ongoing compliance before the Federal Revenue.",
     },
   },
   {
     title: {
-      pt: "Concessionárias e comissões de segurança",
-      en: "Concessionaires and security commissions",
+      pt: "Interlocução institucional",
+      en: "Institutional interface",
     },
     body: {
-      pt: "A relação com a administração aeroportuária e as Comissões de Segurança Aeroportuária, quando a operação vive dentro do aeroporto.",
-      en: "The relationship with the airport administration and the Airport Security Commissions, when the operation lives inside the airport.",
+      pt: "A relação contínua com ANAC, Receita Federal, Polícia Federal, TSA, ICAO e concessionárias, ao lado do jurídico do cliente.",
+      en: "The continuous relationship with ANAC, the Federal Revenue, the Federal Police, TSA, ICAO and concessionaires, beside the client’s counsel.",
     },
   },
 ];
@@ -186,26 +186,26 @@ export const sectors = [
 export const pages = {
   services: {
     label: { pt: "Atuação", en: "Practice" },
-    title: { pt: "Quatro frentes. Uma liderança.", en: "Four fronts. One leadership." },
+    title: { pt: "Quatro frentes. Uma regulação.", en: "Four fronts. One regulation." },
     description: {
-      pt: "AVSEC e representação de operadores aéreos, projetos e infraestrutura aeroportuária, alfandegamento e courier, e interlocução institucional com as autoridades da aviação civil.",
-      en: "AVSEC and air-operator representation, airport projects and infrastructure, bonding and courier, and the institutional interface with the civil aviation authorities.",
+      pt: "Operações aeronáuticas e AVSEC, projetos e infraestrutura regulada, alfandegamento e cross-border, e interlocução institucional. Conduzidas juntas, pela mesma liderança.",
+      en: "Aeronautical operations and AVSEC, regulated infrastructure projects, bonding and cross-border, and the institutional interface. Run together, by the same leadership.",
     },
     lead: {
-      pt: "A frente principal é AVSEC e a representação nacional de operadores aéreos. As outras três existem porque a operação aeroportuária as puxa — projeto, recinto e a relação contínua com o órgão.",
-      en: "The lead front is AVSEC and national representation of air operators. The other three exist because an airport operation pulls them in — the project, the premises and the continuous relationship with the authority.",
+      pt: "Nenhuma frente esgota a IRIDIA. Aviação civil, infraestrutura, alfândega e a relação com o órgão são conduzidas como uma regulação só — não como especialidades isoladas.",
+      en: "No single front is the whole of IRIDIA. Civil aviation, infrastructure, customs and the relationship with the authority are run as one regulation — not as isolated specialisms.",
     },
   },
   sectors: {
     label: { pt: "Setores", en: "Sectors" },
     title: { pt: "Onde a operação acontece.", en: "Where the operation happens." },
     description: {
-      pt: "Operadores aéreos internacionais, projetos e hangares, recintos alfandegados e courier, concessionárias e comissões de segurança aeroportuária.",
-      en: "International air operators, projects and hangars, bonded premises and courier, concessionaires and airport security commissions.",
+      pt: "Operações aeronáuticas, projetos e infraestrutura regulada, alfandegamento e cross-border, e a interlocução com autoridades federais.",
+      en: "Aeronautical operations, regulated infrastructure projects, bonding and cross-border, and the interface with federal authorities.",
     },
     lead: {
-      pt: "O ponto em comum é o aeroporto e a autoridade que o regula. Não é um setor genérico de comércio.",
-      en: "What they share is the airport and the authority that regulates it. Not a generic trade sector.",
+      pt: "O que essas operações têm em comum é a regulação que atravessa mais de uma autoridade. A IRIDIA as conduz juntas.",
+      en: "What these operations share is regulation that crosses more than one authority. IRIDIA runs them together.",
     },
   },
   insights: {
@@ -231,8 +231,8 @@ export const pages = {
       en: "Rafaela Mayumi Takaoka Tashima, founder and head of regulatory affairs at IRIDIA Consulting. OAB/SP, Ibmec, PUC-SP and FGV. São Paulo and Guarulhos.",
     },
     lead: {
-      pt: "A IRIDIA é uma prática de uma fundadora. Rafaela Tashima permanece do diagnóstico à interface com a autoridade, ao lado do jurídico e das equipes técnicas do cliente.",
-      en: "IRIDIA is a founder’s practice. Rafaela Tashima stays from diagnosis through the interface with the authority, beside counsel and the client’s technical teams.",
+      pt: "A IRIDIA conduz a regulação de operações complexas de ponta a ponta. Rafaela Tashima permanece do diagnóstico à interface com a autoridade, ao lado do jurídico e das equipes técnicas do cliente.",
+      en: "IRIDIA runs regulation of complex operations end to end. Rafaela Tashima stays from diagnosis through the interface with the authority, beside counsel and the client’s technical teams.",
     },
     role: home.founderRole,
     name: "Rafaela Mayumi Takaoka Tashima",
@@ -385,8 +385,8 @@ export const formCopy = {
 
 export const footer = {
   blurb: {
-    pt: "Representação AVSEC e assuntos regulatórios da aviação civil no Brasil.",
-    en: "AVSEC representation and civil aviation regulatory affairs in Brazil.",
+    pt: "Consultoria regulatória para operações complexas no Brasil.",
+    en: "Regulatory advisory for complex operations in Brazil.",
   },
   practice: { pt: "Atuação", en: "Practice" },
   firm: { pt: "Firma", en: "Firm" },
