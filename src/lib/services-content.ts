@@ -28,11 +28,11 @@ export const services: ServiceContent[] = [
     },
     summary: {
       pt: "Responsável nacional AVSEC para operadores aéreos internacionais. Programas de segurança, controle de qualidade e a interface contínua com a ANAC.",
-      en: "National AVSEC representative for international air operators. Security programmes, quality control and the continuous interface with ANAC.",
+      en: "National AVSEC representative for international air operators. Security programs, quality control and the continuous interface with ANAC.",
     },
     lead: {
       pt: "Uma das quatro frentes: a representação nacional de operadores aéreos. Programas de segurança, controle de qualidade e a interface com a ANAC, a administração aeroportuária e as comissões de segurança — conduzidas dentro da mesma regulação, não como uma especialidade isolada.",
-      en: "One of four fronts: national representation of air operators. Security programmes, quality control and the interface with ANAC, the airport administration and the security commissions — run inside the same regulation, not as an isolated specialism.",
+      en: "One of four fronts: national representation of air operators. Security programs, quality control, and the interface with ANAC, the airport administration, and airport security commissions — handled within the same regulatory mandate, not as a standalone specialty.",
     },
     context: {
       pt: [
@@ -41,7 +41,7 @@ export const services: ServiceContent[] = [
       ],
       en: [
         "The national responsible-person role is not a name on a form. It is who keeps the PSOA and the PSESCA consistent with the real operation, who maintains the ANAC registrations, and who is in the room when an inspection, a technical visit or an incident needs an answer on time.",
-        "The quality-control programme is part of that mandate: audits, inspections, AVSEC tests and corrective-action plans. AVSEC cybersecurity, dangerous goods, victim assistance (PAV), accessibility (PNAE) and the management of critical incidents sit in the same work. Representation on Airport Security Commissions, and preparation for ANAC inspections, TSA technical visits and USAP exercises (ICAO), stay with the same leadership.",
+        "The quality-control program is part of that mandate: audits, inspections, AVSEC tests and corrective-action plans. AVSEC cybersecurity, dangerous goods, victim assistance (PAV), accessibility (PNAE) and the management of critical incidents sit in the same work. Representation on Airport Security Commissions, and preparation for ANAC inspections, TSA technical visits and USAP exercises (ICAO), stay with the same leadership.",
       ],
     },
     approachTitle: { pt: "Como o mandato é conduzido", en: "How the mandate is run" },
@@ -55,7 +55,7 @@ export const services: ServiceContent[] = [
       en: [
         "Assumption of the national AVSEC responsible-person role, with a clear mandate toward the operation and ANAC.",
         "Drafting and maintenance of the PSOA, the PSESCA and the corresponding registrations.",
-        "Quality-control programme: audits, inspections, tests and action plans.",
+        "Quality-control program: audits, inspections, tests and action plans.",
         "Presence at security commissions, inspections, technical visits and in the response to critical incidents.",
       ],
     },
@@ -68,7 +68,7 @@ export const services: ServiceContent[] = [
       ],
       en: [
         "Continuous national AVSEC representation for the air operator.",
-        "Security programmes and ANAC registrations kept in order.",
+        "Security programs and ANAC registrations kept in order.",
         "Quality control with a record of tests, findings and corrections.",
         "Interface with the airport administration and the security commissions.",
       ],
@@ -80,7 +80,7 @@ export const services: ServiceContent[] = [
         { name: "TSA e ICAO", note: "Visitas técnicas e preparação no âmbito do USAP, quando a operação as exige." },
       ],
       en: [
-        { name: "ANAC", note: "Security programmes, registrations, inspection and the national responsible-person role." },
+        { name: "ANAC", note: "Security programs, registrations, inspection and the national responsible-person role." },
         { name: "Airport administration and security commissions", note: "The daily interface of the operation and the airport security commission." },
         { name: "TSA and ICAO", note: "Technical visits and preparation under USAP, when the operation requires them." },
       ],
@@ -103,11 +103,11 @@ export const services: ServiceContent[] = [
     },
     context: {
       pt: [
-        "A IRIDIA acompanha o projeto do ponto de vista regulatório, de AVSEC e aduaneiro. Isso inclui a revisão técnica de plantas — os page-turns — de CFTV, controle de acesso, biometria, raios-X e perímetro, junto a projetistas e construtoras.",
+        "A IRIDIA acompanha o projeto do ponto de vista regulatório, de AVSEC e aduaneiro. Isso inclui a revisão técnica das plantas de CFTV, controle de acesso, biometria, raios-X e perímetro, junto a projetistas e construtoras.",
         "Quando o contrato é de segurança eletrônica ou de obra, o trabalho regulatório entra ao lado do escritório jurídico do cliente. A IRIDIA não substitui o advogado do contrato. Sustenta a camada técnica que a autoridade e a concessionária vão examinar.",
       ],
       en: [
-        "IRIDIA follows the project from the regulatory, AVSEC and customs point of view. That includes technical review of drawings — the page-turns — for CCTV, access control, biometrics, X-ray and perimeter, with the designers and the contractors.",
+        "IRIDIA reviews the project from the regulatory, AVSEC, and customs standpoint. That includes drawing reviews — page-turns — of CCTV, access control, biometrics, X-ray, and perimeter with the designers and the contractors.",
         "When the contract is for electronic security or for the works, the regulatory work sits beside the client’s law firm. IRIDIA does not replace counsel on the contract. It carries the technical layer the authority and the concessionaire will examine.",
       ],
     },
@@ -134,7 +134,7 @@ export const services: ServiceContent[] = [
         "Camada técnica alinhada ao contrato que o jurídico conduz.",
       ],
       en: [
-        "The project read against AVSEC and the customs requirement, before the concrete.",
+        "The project read against AVSEC and customs requirements before construction locks them in.",
         "Security drawings reviewed with the people who design and the people who build.",
         "Commissioning followed with the authorities and the concessionaire.",
         "A technical layer aligned to the contract counsel is running.",
@@ -175,7 +175,7 @@ export const services: ServiceContent[] = [
       ],
       en: [
         "IRIDIA structures the licensing and the ongoing compliance of bonded premises and courier operations. The technical layer — Recintos API, CCT, CCTV and remote physical verification — is part of the design, not an IT annex.",
-        "When the cargo or the site requires it, coordination with Vigiagro, the fire service (AVCB) and Anvisa comes in. Logistics condominiums, guarantees and customs bonds are treated as part of the structure, at the scale the operation needs. This front is substantial. It is not the centre of everything IRIDIA does.",
+        "When the cargo or the site requires it, coordination with Vigiagro, the fire service (AVCB) and Anvisa comes in. Logistics condominiums, guarantees and customs bonds are treated as part of the structure, at the scale the operation needs. This front is substantial. It is not the center of everything IRIDIA does.",
       ],
     },
     approachTitle: { pt: "Como o mandato é conduzido", en: "How the mandate is run" },
@@ -188,7 +188,7 @@ export const services: ServiceContent[] = [
       ],
       en: [
         "Structuring the licence of the premises or the courier operation before the Federal Revenue.",
-        "Ongoing compliance after the authorisation, with the dossier an inspection reopens.",
+        "Ongoing compliance after the authorization, with the file an inspection will reopen.",
         "Regulatory integrations: Recintos API, CCT, CCTV and remote physical verification.",
         "Coordination with intervening authorities, the logistics condominium, guarantees and insurance, when the operation requires them.",
       ],
@@ -231,7 +231,7 @@ export const services: ServiceContent[] = [
     },
     lead: {
       pt: "A autorização e o programa não encerram a relação com o órgão. Consulta pública, mudança de norma, exigência e fiscalização voltam para quem já conhece o dossiê — e para quem fala a língua em que a matriz e a autoridade precisam ser traduzidas uma para a outra.",
-      en: "The authorisation and the programme do not end the relationship with the authority. A public consultation, a change in the rules, a demand and an inspection come back to the person who already knows the dossier — and who speaks the language in which headquarters and the authority need to be translated for each other.",
+      en: "The authorization and the program do not end the relationship with the authority. A public consultation, a rule change, a demand, or an inspection comes back to the person who already knows the file — and who can speak for headquarters and for the authority in the same matter.",
     },
     context: {
       pt: [
@@ -253,7 +253,7 @@ export const services: ServiceContent[] = [
       ],
       en: [
         "A continuous interface with the competent authority, by the same leadership that opened the mandate.",
-        "Monitoring of what changes in the rules and of the effect on an operation already authorised.",
+        "Monitoring of what changes in the rules and of the effect on an operation already authorized.",
         "Work in Portuguese, English and Spanish, for headquarters and for the authority.",
         "Work beside counsel and global compliance teams, without duplicating the law firm.",
       ],

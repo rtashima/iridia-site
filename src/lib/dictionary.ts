@@ -148,7 +148,7 @@ export const sectors = [
     },
     body: {
       pt: "Operadores aéreos cuja presença no Brasil pede representação nacional, programas de segurança e interface com a ANAC — uma frente da regulação, conduzida junto com as outras.",
-      en: "Air operators whose presence in Brazil requires national representation, security programmes and an interface with ANAC — one regulatory front, run together with the others.",
+      en: "Air operators whose presence in Brazil requires national representation, security programs, and an interface with ANAC — one regulatory front, handled together with the others.",
     },
   },
   {
@@ -193,7 +193,7 @@ export const pages = {
     },
     lead: {
       pt: "Nenhuma frente esgota a IRIDIA. Aviação civil, infraestrutura, alfândega e a relação com o órgão são conduzidas como uma regulação só — não como especialidades isoladas.",
-      en: "No single front is the whole of IRIDIA. Civil aviation, infrastructure, customs and the relationship with the authority are run as one regulation — not as isolated specialisms.",
+      en: "No single front defines IRIDIA. Civil aviation, infrastructure, customs, and the relationship with the authority are handled as one regulatory mandate — not as standalone specialties.",
     },
   },
   sectors: {
@@ -227,8 +227,8 @@ export const pages = {
       en: "Who conducts the mandate.",
     },
     description: {
-      pt: "Rafaela Mayumi Takaoka Tashima, fundadora e head de assuntos regulatórios da IRIDIA Consulting. OAB/SP, Ibmec, PUC-SP e FGV. São Paulo e Guarulhos.",
-      en: "Rafaela Mayumi Takaoka Tashima, founder and head of regulatory affairs at IRIDIA Consulting. OAB/SP, Ibmec, PUC-SP and FGV. São Paulo and Guarulhos.",
+      pt: "Rafaela Mayumi Takaoka Tashima, fundadora e head de assuntos regulatórios da IRIDIA Consulting. OAB/SP 459.079. Ibmec e FGV Direito SP. São Paulo e Guarulhos.",
+      en: "Rafaela Mayumi Takaoka Tashima, founder and head of regulatory affairs at IRIDIA Consulting. Brazilian attorney admitted to the São Paulo Bar (OAB/SP 459.079). Ibmec and FGV Direito SP. São Paulo and Guarulhos.",
     },
     lead: {
       pt: "A IRIDIA conduz a regulação de operações complexas de ponta a ponta. Rafaela Tashima permanece do diagnóstico à interface com a autoridade, ao lado do jurídico e das equipes técnicas do cliente.",
@@ -242,30 +242,32 @@ export const pages = {
     },
     bio: {
       pt: [
-        "Advogada inscrita na OAB/SP. Bacharel em Direito pelo Ibmec, com LLM em Direito Tributário pela PUC-SP, LLM em Direito Bancário e Finanças pela FGV e MBA Executivo em Direito Internacional pela FGV.",
-        "Experiência executiva liderando assuntos regulatórios em operações aeroportuárias e logísticas internacionais de grande porte no Brasil. Mais de dez anos de atuação em ambientes de alta complexidade — aviação civil, comércio exterior e relações com autoridades brasileiras.",
-        "Na IRIDIA, o mandato não muda de mãos. A fundadora conduz a interface com as autoridades, em português, inglês e espanhol, com presença em São Paulo e Guarulhos, trabalhando com o escritório jurídico, os projetistas e as equipes técnicas de cada cliente.",
+        "Advogada inscrita na OAB/SP (459.079), graduada em Direito pelo Ibmec. Possui LL.M. em Direito Bancário, Societário, Financeiro e Mercado de Capitais e Executive MBA em Direito Internacional pela FGV Direito SP, e cursa atualmente dois LL.M.s pelo Ibmec — em Direito Tributário e em Direito Digital, Inovação e Novas Tecnologias.",
+        "Experiência executiva na liderança de assuntos regulatórios de operações aeroportuárias e logísticas internacionais de grande porte no Brasil. Mais de dez anos em ambientes de alta complexidade — aviação civil, comércio exterior e relação com autoridades brasileiras.",
+        "Na IRIDIA, o mandato não muda de mãos. A fundadora conduz a interface com as autoridades, em português, inglês e espanhol, a partir de São Paulo e Guarulhos, ao lado do escritório de advocacia, dos projetistas e das equipes técnicas de cada cliente.",
       ],
       en: [
-        "A lawyer admitted to the OAB/SP. She holds a law degree from Ibmec, an LLM in Tax Law from PUC-SP, an LLM in Banking Law and Finance from FGV, and an Executive MBA in International Law from FGV.",
-        "Executive experience leading regulatory affairs in large-scale international airport and logistics operations in Brazil. More than ten years in high-complexity environments — civil aviation, foreign trade and relations with Brazilian authorities.",
-        "At IRIDIA the mandate does not change hands. The founder conducts the interface with the authorities, in Portuguese, English and Spanish, from São Paulo and Guarulhos, working with each client’s law firm, designers and technical teams.",
+        "Brazilian attorney admitted to the São Paulo Bar (OAB/SP 459.079), holding an LL.B. from Ibmec. She earned an LL.M. in Banking, Corporate, Finance, and Securities Law and an Executive MBA in International Law from FGV Direito SP, and is currently pursuing two LL.M. degrees at Ibmec — in Tax Law and in Digital Law, Innovation, and New Technologies.",
+        "She has led regulatory affairs for large-scale international airport and logistics operations in Brazil, with more than ten years in high-complexity settings — civil aviation, foreign trade, and engagement with Brazilian authorities.",
+        "At IRIDIA, the mandate does not change hands. The founder handles the interface with the authorities, in Portuguese, English, and Spanish, from São Paulo and Guarulhos, alongside each client’s law firm, designers, and technical teams.",
       ],
     },
     credentials: {
       pt: [
-        "OAB/SP",
-        "Ibmec — Bacharel em Direito",
-        "PUC-SP — LLM em Direito Tributário",
-        "FGV — LLM em Direito Bancário e Finanças",
-        "FGV — MBA Executivo em Direito Internacional",
+        "OAB/SP 459.079",
+        "Ibmec — Graduação em Direito",
+        "FGV Direito SP — LL.M. em Direito Bancário, Societário, Financeiro e Mercado de Capitais",
+        "FGV Direito SP — Executive MBA em Direito Internacional",
+        "Ibmec — LL.M. em Direito Tributário (em curso)",
+        "Ibmec — LL.M. em Direito Digital, Inovação e Novas Tecnologias (em curso)",
       ],
       en: [
-        "OAB/SP",
-        "Ibmec — Bachelor of Laws",
-        "PUC-SP — LLM in Tax Law",
-        "FGV — LLM in Banking Law and Finance",
-        "FGV — Executive MBA in International Law",
+        "São Paulo Bar (OAB/SP) 459.079",
+        "Ibmec — LL.B.",
+        "FGV Direito SP — LL.M. in Banking, Corporate, Finance, and Securities Law",
+        "FGV Direito SP — Executive MBA in International Law and Legal Studies",
+        "Ibmec — LL.M. in Tax Law (in progress)",
+        "Ibmec — LL.M. in Digital Law, Innovation, and New Technologies (in progress)",
       ],
     },
     practiceLabel: { pt: "Como o mandato funciona", en: "How a mandate works" },
@@ -334,14 +336,14 @@ export const pages = {
 export const formCopy = {
   name: { pt: "Nome", en: "Name" },
   email: { pt: "E-mail", en: "Email" },
-  organization: { pt: "Organização", en: "Organisation" },
+  organization: { pt: "Organização", en: "Organization" },
   phone: { pt: "Telefone", en: "Telephone" },
   topic: { pt: "Assunto", en: "Subject" },
   topicPlaceholder: { pt: "Selecione", en: "Select" },
   message: { pt: "Mensagem", en: "Message" },
   consent: {
     pt: "Autorizo o uso destes dados para responder a este contato, nos termos da",
-    en: "I authorise the use of this information to reply to this enquiry, as described in the",
+    en: "I authorize the use of this information to reply to this inquiry, as described in the",
   },
   submit: { pt: "Enviar mensagem", en: "Send message" },
   sending: { pt: "Enviando…", en: "Sending…" },

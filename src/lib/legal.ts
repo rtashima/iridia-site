@@ -13,7 +13,7 @@ export const legal = {
     updatedLabel: { pt: "Atualizada em 13 de dezembro de 2026.", en: "Updated on 13 December 2026." },
     intro: {
       pt: "Esta política descreve como a IRIDIA Consulting trata dados pessoais coletados neste site. Ela foi escrita para o visitante e para quem envia um contato, nos termos da Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais).",
-      en: "This policy describes how IRIDIA Consulting handles personal data collected on this website. It is written for visitors and for anyone who sends an enquiry, under Law no. 13,709/2018 (the Brazilian General Data Protection Law).",
+      en: "This policy describes how IRIDIA Consulting handles personal data collected on this website. It is written for visitors and for anyone who sends an inquiry, under Law no. 13,709/2018 (the Brazilian General Data Protection Law).",
     },
     sections: {
       pt: [
@@ -98,7 +98,7 @@ export const legal = {
         {
           heading: "What data is processed",
           paragraphs: [
-            "If you send the contact form, we process the information you provide: name, email, organisation, telephone, subject and message, together with the record that you authorised the use of that information for a reply.",
+            "If you send the contact form, we process the information you provide: name, email, organization, telephone, subject and message, together with the record that you authorized the use of that information for a reply.",
             "The site does not ask you to register, does not keep a user account and does not use advertising or tracking cookies. If you dismiss the language notice, that preference stays in your browser (local storage) and is not sent to IRIDIA.",
             "Hosting may generate technical access logs — such as IP address, date, time and the page requested — for security and operation of the site. Those logs are not used to build a commercial profile.",
           ],
@@ -106,14 +106,14 @@ export const legal = {
         {
           heading: "Why the data is used",
           paragraphs: [
-            "Form data is used to read the enquiry, reply, and, where appropriate, continue a conversation about a mandate. We do not use it for mailing lists and we do not sell it.",
+            "Form data is used to read the inquiry, reply, and, where appropriate, continue a conversation about a mandate. We do not use it for mailing lists and we do not sell it.",
             "Technical logs are used to keep the site available and secure.",
           ],
         },
         {
           heading: "Legal basis",
           paragraphs: [
-            "Replying to an enquiry you start relies on article 7, V, of the LGPD (preliminary procedures related to a contract, at the data subject’s request) and, when you tick the authorisation on the form, on article 7, I (consent).",
+            "Replying to an inquiry you start relies on article 7, V, of the LGPD (preliminary procedures related to a contract, at the data subject’s request) and, when you check the consent box on the form, on article 7, I (consent).",
             "Keeping technical security logs relies on the controller’s legitimate interest (article 7, IX), limited to operation and protection of the site.",
           ],
         },
@@ -136,7 +136,7 @@ export const legal = {
           heading: "Your rights",
           paragraphs: [
             "You may request confirmation of processing, access, correction, anonymisation, blocking or deletion of unnecessary data, portability, information about sharing, and withdrawal of consent, under articles 18 and 19 of the LGPD.",
-            "The request should be sent to business@iridiaconsulting.com.br, with enough detail to locate the enquiry. A reply will be given within the statutory periods. You may also lodge a complaint with the Brazilian National Data Protection Authority (ANPD).",
+            "The request should be sent to business@iridiaconsulting.com.br, with enough detail to locate the inquiry. A reply will be given within the statutory periods. You may also lodge a complaint with the Brazilian National Data Protection Authority (ANPD).",
           ],
         },
         {
@@ -148,13 +148,13 @@ export const legal = {
         {
           heading: "Children and adolescents",
           paragraphs: [
-            "This site is not directed at children or adolescents and does not knowingly collect data of anyone under 18. An enquiry sent on behalf of a company should be sent by someone with capacity to do so.",
+            "This site is not directed at children or adolescents and does not knowingly collect data of anyone under 18. An inquiry sent on behalf of a company should be sent by someone with capacity to do so.",
           ],
         },
         {
           heading: "Changes",
           paragraphs: [
-            "If this policy changes, the new version will be published on this page with the update date. Use of the site after publication indicates awareness of the current version. An enquiry already sent remains governed by the policy accepted at the time of sending, without prejudice to rights provided by law.",
+            "If this policy changes, the new version will be published on this page with the update date. Use of the site after publication indicates awareness of the current version. An inquiry already sent remains governed by the policy accepted at the time of sending, without prejudice to rights provided by law.",
           ],
         },
       ],
@@ -247,13 +247,13 @@ export const legal = {
           heading: "Use of the site",
           paragraphs: [
             "You may read the pages to inform yourself about the firm. You may not use the site to send malware, attempt to reach non-public areas, overload the infrastructure, or collect data by abusive automated means.",
-            "Information in the form must be accurate and relevant to a professional enquiry. Do not send other people’s personal data without a basis for doing so, and do not send confidential documents of an operation before there is a mandate.",
+            "Information in the form must be accurate and relevant to a professional inquiry. Do not send other people’s personal data without a basis for doing so, and do not send confidential documents of an operation before there is a mandate.",
           ],
         },
         {
           heading: "Intellectual property",
           paragraphs: [
-            "The text, the mark, the logo and the organisation of the pages belong to IRIDIA Consulting or are used with permission. A short quotation is permitted with credit and the address of the page. Full reproduction, use of the mark or commercial reuse of the content requires prior permission.",
+            "The text, the mark, the logo and the organization of the pages belong to IRIDIA Consulting or are used with permission. A short quotation is permitted with credit and the address of the page. Full reproduction, use of the mark or commercial reuse of the content requires prior permission.",
           ],
         },
         {
