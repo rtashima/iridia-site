@@ -20,7 +20,7 @@ export const legal = {
         {
           heading: "Quem é o controlador",
           paragraphs: [
-            "O controlador dos dados pessoais tratados por meio deste site é a IRIDIA Consulting, com presença em São Paulo e Guarulhos, Brasil.",
+            "O controlador dos dados pessoais tratados por meio deste site é a IRIDIA Consulting, com sede em São Paulo, Brasil, e atuação em todo o território nacional.",
             "O canal para assuntos de privacidade, inclusive para o exercício de direitos de titular, é business@iridiaconsulting.com.br. Esse é também o canal de contato do encarregado pelo tratamento de dados pessoais.",
           ],
         },
@@ -91,7 +91,7 @@ export const legal = {
         {
           heading: "Who the controller is",
           paragraphs: [
-            "The controller of personal data processed through this website is IRIDIA Consulting, with a presence in São Paulo and Guarulhos, Brazil.",
+            "The controller of personal data processed through this website is IRIDIA Consulting, headquartered in São Paulo, Brazil, with nationwide coverage.",
             "The channel for privacy matters, including data-subject requests, is business@iridiaconsulting.com.br. That is also the contact channel of the person in charge of personal-data processing.",
           ],
         },
@@ -177,7 +177,7 @@ export const legal = {
         {
           heading: "O que este site é",
           paragraphs: [
-            "O site apresenta a IRIDIA Consulting, consultoria regulatória com presença em São Paulo e Guarulhos. As páginas descrevem áreas de atuação, setores e notas de orientação.",
+            "O site apresenta a IRIDIA Consulting, consultoria regulatória com sede em São Paulo e atuação em todo o território nacional. As páginas descrevem áreas de atuação, setores e notas de orientação.",
             "Nada neste site é oferta pública de serviço, parecer jurídico, opinião formal sobre um caso ou promessa de resultado perante qualquer autoridade. A descrição de uma frente regulatória não significa que ela se aplique à sua operação.",
           ],
         },
@@ -232,7 +232,7 @@ export const legal = {
         {
           heading: "What this site is",
           paragraphs: [
-            "The site presents IRIDIA Consulting, a regulatory consultancy with a presence in São Paulo and Guarulhos. The pages describe areas of work, sectors and orientation notes.",
+            "The site presents IRIDIA Consulting, a regulatory consultancy headquartered in São Paulo, with nationwide coverage. The pages describe areas of work, sectors and orientation notes.",
             "Nothing on this site is a public offer of services, a legal opinion, a formal view on a matter, or a promise of a result before any authority. A description of a regulatory front does not mean that it applies to your operation.",
           ],
         },

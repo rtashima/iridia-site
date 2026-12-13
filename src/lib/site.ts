@@ -6,7 +6,7 @@ export const site = {
   phoneTel: "+551134284267",
   whatsapp: "https://wa.me/551134284267",
   linkedin: "https://www.linkedin.com/company/iridiaconsulting",
-  locations: ["São Paulo", "Guarulhos"] as const,
+  locations: ["São Paulo"] as const,
 } as const;
 
 export type Locale = "pt" | "en";

@@ -5,15 +5,15 @@ type L = Record<Locale, string>;
 
 export const ui = {
   skip: { pt: "Ir para o conteúdo", en: "Skip to content" },
-  cta: { pt: "Fale com a IRIDIA", en: "Talk to IRIDIA" },
-  ctaShort: { pt: "Fale com a IRIDIA", en: "Talk to IRIDIA" },
+  cta: { pt: "Entrar em contato", en: "Contact us" },
+  ctaShort: { pt: "Entrar em contato", en: "Contact us" },
   menu: { pt: "Abrir menu", en: "Open menu" },
   close: { pt: "Fechar menu", en: "Close menu" },
   language: { pt: "Idioma", en: "Language" },
   read: { pt: "Ler o texto", en: "Read the note" },
   allInsights: { pt: "Todos os textos", en: "All notes" },
   backInsights: { pt: "Insights", en: "Insights" },
-  backServices: { pt: "Atuação", en: "Practice" },
+  backServices: { pt: "Áreas de atuação", en: "Practice areas" },
   context: { pt: "O contexto", en: "The context" },
   deliverables: { pt: "O que entregamos", en: "What we deliver" },
   authorities: { pt: "Órgãos e interfaces", en: "Authorities and interfaces" },
@@ -44,10 +44,9 @@ export const ui = {
 } as const;
 
 export const nav = [
-  { key: "services" as const, label: { pt: "Atuação", en: "Practice" } },
-  { key: "sectors" as const, label: { pt: "Setores", en: "Sectors" } },
+  { key: "about" as const, label: { pt: "Sobre a IRIDIA", en: "About IRIDIA" } },
+  { key: "services" as const, label: { pt: "Áreas de atuação", en: "Practice Areas" } },
   { key: "insights" as const, label: { pt: "Insights", en: "Insights" } },
-  { key: "about" as const, label: { pt: "Liderança", en: "Leadership" } },
 ];
 
 export const topics: { id: TopicId; label: L }[] = [
@@ -92,52 +91,87 @@ export const home = {
     en: "IRIDIA Consulting — Regulatory advisory for complex operations in Brazil",
   },
   description: {
-    pt: "Regulação integrada para operações complexas e altamente reguladas no Brasil: aviação civil, infraestrutura, operações alfandegadas e interlocução contínua com autoridades federais.",
-    en: "Integrated regulatory advisory for complex, highly regulated operations in Brazil: civil aviation, infrastructure, bonded operations and a continuous interface with federal authorities.",
+    pt: "Aviação civil e AVSEC, infraestrutura aeroportuária, recintos alfandegados, habilitações aduaneiras e regimes especiais.",
+    en: "Civil aviation and aviation security (AVSEC), airport infrastructure, customs-bonded facilities, customs authorizations, and special customs regimes.",
   },
   h1: {
-    pt: "Regulação integrada para operações complexas no Brasil.",
-    en: "Integrated regulatory advisory for complex operations in Brazil.",
+    pt: "Consultoria regulatória para operações complexas no Brasil",
+    en: "Regulatory advisory for complex operations in Brazil",
   },
   lead: {
-    pt: "Enquanto consultorias tradicionais atuam em silos técnicos, a IRIDIA conduz a regulação de ponta a ponta — integrando aviação civil, infraestrutura aeroportuária, operações alfandegadas e interlocução contínua com autoridades federais.",
-    en: "Where traditional consultancies work in technical silos, IRIDIA runs regulation end to end — joining civil aviation, airport infrastructure, bonded operations and a continuous interface with federal authorities.",
+    pt: "Aviação civil e AVSEC, infraestrutura aeroportuária, recintos alfandegados, habilitações aduaneiras e regimes especiais.",
+    en: "Civil aviation and aviation security (AVSEC), airport infrastructure, customs-bonded facilities, customs authorizations, and special customs regimes.",
   },
-  secondary: { pt: "Ver a atuação", en: "See the practice" },
-  domainsLabel: { pt: "Atuação", en: "Practice" },
-  sectorsLabel: { pt: "Setores", en: "Sectors" },
-  sectorsTitle: {
-    pt: "Empresas cuja operação não anda sem a autoridade competente.",
-    en: "Companies whose operation does not move without the competent authority.",
+  heroCta: { pt: "Áreas de atuação", en: "Practice areas" },
+  integratedTitle: { pt: "Atuação regulatória integrada", en: "Integrated regulatory advisory" },
+  integrated: {
+    pt: [
+      "A IRIDIA Consulting assessora empresas nacionais e estrangeiras na estruturação e implantação de operações no Brasil e na gestão de suas obrigações regulatórias.",
+      "A atuação compreende a análise normativa, a avaliação de requisitos técnicos e operacionais e a interlocução com as autoridades competentes.",
+    ],
+    en: [
+      "IRIDIA Consulting advises Brazilian and international companies on establishing operations in Brazil and managing their ongoing regulatory obligations.",
+      "Its practice encompasses regulatory analysis, assessment of technical and operational requirements, and engagement with the relevant authorities.",
+    ],
   },
-  sectorsLink: { pt: "Ver os setores", en: "See the sectors" },
-  founderLabel: { pt: "Quem conduz", en: "Who leads the work" },
-  founderRole: {
+  areasTitle: { pt: "Áreas de atuação", en: "Practice areas" },
+  areas: {
+    pt: [
+      {
+        title: "Aviação Civil, AVSEC e Representação Nacional",
+        body: "Assessoria regulatória a operadores aéreos internacionais, atuação como Responsável Nacional AVSEC, gestão de programas de segurança da aviação civil e acompanhamento de fiscalizações, auditorias e ações corretivas.",
+      },
+      {
+        title: "Infraestrutura Aeroportuária e Projetos Regulados",
+        body: "Acompanhamento regulatório de projetos, obras e implantação de instalações aeroportuárias e logísticas, incluindo análise de projetos quanto aos requisitos AVSEC e aduaneiros, em coordenação com equipes de engenharia e concessionárias.",
+      },
+      {
+        title: "Alfandegamento e Operações Aduaneiras",
+        body: "Condução de processos de alfandegamento de recintos, habilitações perante a Receita Federal (remessa expressa, PRC, Radar/Siscomex), certificação Operador Econômico Autorizado (OEA) e regimes aduaneiros especiais (Depósito Afiançado, Entreposto Aduaneiro, entre outros). Assessoria quanto aos requisitos de controle aduaneiro e à integração com os sistemas exigidos pela Receita Federal.",
+      },
+      {
+        title: "Assuntos Regulatórios e Relações Institucionais",
+        body: "Análise normativa, avaliação de riscos regulatórios, acompanhamento de processos administrativos e interlocução técnica e institucional com ANAC, Receita Federal, Polícia Federal, MAPA e ANVISA, conforme a natureza da operação.",
+      },
+    ],
+    en: [
+      {
+        title: "Civil Aviation, AVSEC, and National Representation",
+        body: "Regulatory advisory for international air carriers, service as designated national aviation security (AVSEC) representative in Brazil, management of aviation security programs, and support during regulatory inspections and audits, including corrective action management.",
+      },
+      {
+        title: "Airport Infrastructure and Regulated Projects",
+        body: "Regulatory advisory throughout the design, construction, and implementation of airport and logistics facilities, including project reviews against aviation security and customs requirements, in coordination with engineering teams and airport concessionaires.",
+      },
+      {
+        title: "Customs-Bonded Facilities and Customs Operations",
+        body: "Management of applications to the Brazilian Federal Revenue Service (RFB) for the authorization of customs-bonded facilities, customs authorizations (express courier, Brazil's Remessa Conforme Program — PRC, and Radar/Siscomex registration), Authorized Economic Operator (AEO) certification, and special customs regimes (Depósito Afiançado, Entreposto Aduaneiro, among others). Advisory on customs control requirements and mandatory systems integration.",
+      },
+      {
+        title: "Regulatory Affairs and Institutional Relations",
+        body: "Regulatory analysis, risk assessments, support in administrative proceedings, and engagement with Brazil's National Civil Aviation Agency (ANAC), Federal Revenue Service (RFB), Federal Police, Ministry of Agriculture and Livestock (MAPA), and National Health Surveillance Agency (ANVISA), as applicable.",
+      },
+    ],
+  },
+  leadershipLabel: { pt: "Liderança", en: "Leadership" },
+  leadershipName: { pt: "Rafaela Tashima", en: "Rafaela Tashima" },
+  leadershipRole: {
     pt: "Fundadora e Head de Assuntos Regulatórios",
     en: "Founder & Head of Regulatory Affairs",
   },
-  founderLink: { pt: "Liderança", en: "Leadership" },
-  statement: {
-    pt: "Uma fundadora. O mandato inteiro.",
-    en: "One founder. The whole mandate.",
+  leadershipBio: {
+    pt: "Advogada inscrita na OAB/SP (459.079), com formação pelo Ibmec e pela FGV Direito SP. Responsável pela direção técnica da IRIDIA Consulting, atua na condução de projetos regulatórios e na representação institucional perante autoridades competentes.",
+    en: "Brazilian attorney admitted to the São Paulo Bar (OAB/SP 459.079), with academic credentials from Ibmec and FGV Direito SP. She leads IRIDIA Consulting's technical direction and oversees regulatory projects and institutional representation before the relevant authorities.",
   },
-  statementBody: {
-    pt: "A IRIDIA é uma prática fundada e conduzida por Rafaela Tashima. O trabalho permanece com quem o abre, ao lado do jurídico, dos projetistas e das equipes técnicas do cliente — sem um segundo time para o protocolo.",
-    en: "IRIDIA is a practice founded and led by Rafaela Tashima. The work stays with the person who opens it, beside counsel, the designers and the client’s technical teams — without a second team for the filing.",
+  leadershipLink: { pt: "Perfil profissional", en: "Professional profile" },
+  presenceLabel: { pt: "Presença nacional", en: "Nationwide presence" },
+  presence: {
+    pt: "Sede em São Paulo, atuação em todo o território nacional.",
+    en: "Headquartered in São Paulo, with nationwide coverage across Brazil.",
   },
-  insightsLabel: { pt: "Insights", en: "Insights" },
-  insightsTitle: {
-    pt: "Notas sobre a interface com o órgão — quando há o que dizer.",
-    en: "Notes on the interface with the authority — when there is something to say.",
-  },
-  ctaTitle: {
-    pt: "Se a operação depende de uma autoridade federal, o mandato começa por uma conversa.",
-    en: "If the operation depends on a federal authority, the mandate starts with a conversation.",
-  },
-  ctaBody: {
-    pt: "Escreva para business@iridiaconsulting.com.br ou use o formulário. A resposta sai da equipe que conduz o trabalho.",
-    en: "Write to business@iridiaconsulting.com.br or use the form. The reply comes from the team that does the work.",
-  },
+  languagesLabel: { pt: "Idiomas de atendimento", en: "Working languages" },
+  languages: { pt: "Português · Inglês · Espanhol", en: "Portuguese · English · Spanish" },
+  contactTitle: { pt: "Contato", en: "Contact" },
 };
 
 export const sectors = [
@@ -186,14 +220,14 @@ export const sectors = [
 export const pages = {
   services: {
     label: { pt: "Atuação", en: "Practice" },
-    title: { pt: "Quatro frentes. Uma regulação.", en: "Four fronts. One regulation." },
+    title: { pt: "Áreas de atuação", en: "Practice areas" },
     description: {
-      pt: "Operações aeronáuticas e AVSEC, projetos e infraestrutura regulada, alfandegamento e cross-border, e interlocução institucional. Conduzidas juntas, pela mesma liderança.",
-      en: "Aeronautical operations and AVSEC, regulated infrastructure projects, bonding and cross-border, and the institutional interface. Run together, by the same leadership.",
+      pt: "Aviação civil e AVSEC, infraestrutura aeroportuária, alfandegamento e operações aduaneiras, assuntos regulatórios e relações institucionais.",
+      en: "Civil aviation and AVSEC, airport infrastructure, customs-bonded facilities and customs operations, regulatory affairs and institutional relations.",
     },
     lead: {
-      pt: "Nenhuma frente esgota a IRIDIA. Aviação civil, infraestrutura, alfândega e a relação com o órgão são conduzidas como uma regulação só — não como especialidades isoladas.",
-      en: "No single front defines IRIDIA. Civil aviation, infrastructure, customs, and the relationship with the authority are handled as one regulatory mandate — not as standalone specialties.",
+      pt: "A IRIDIA Consulting assessora empresas nacionais e estrangeiras na estruturação e implantação de operações no Brasil e na gestão de suas obrigações regulatórias.",
+      en: "IRIDIA Consulting advises Brazilian and international companies on establishing operations in Brazil and managing their ongoing regulatory obligations.",
     },
   },
   sectors: {
@@ -221,101 +255,65 @@ export const pages = {
     },
   },
   about: {
-    label: { pt: "Liderança", en: "Leadership" },
-    title: {
-      pt: "Quem conduz o mandato.",
-      en: "Who conducts the mandate.",
-    },
+    title: { pt: "Sobre a IRIDIA", en: "About IRIDIA" },
     description: {
-      pt: "Rafaela Mayumi Takaoka Tashima, fundadora e head de assuntos regulatórios da IRIDIA Consulting. OAB/SP 459.079. Ibmec e FGV Direito SP. São Paulo e Guarulhos.",
-      en: "Rafaela Mayumi Takaoka Tashima, founder and head of regulatory affairs at IRIDIA Consulting. Brazilian attorney admitted to the São Paulo Bar (OAB/SP 459.079). Ibmec and FGV Direito SP. São Paulo and Guarulhos.",
+      pt: "Rafaela Tashima, fundadora e head de assuntos regulatórios da IRIDIA Consulting. Advogada inscrita na OAB/SP (459.079), com formação pelo Ibmec e pela FGV Direito SP.",
+      en: "Rafaela Tashima, founder and head of regulatory affairs at IRIDIA Consulting. Brazilian attorney admitted to the São Paulo Bar (OAB/SP 459.079), with academic credentials from Ibmec and FGV Direito SP.",
     },
-    lead: {
-      pt: "A IRIDIA conduz a regulação de operações complexas de ponta a ponta. Rafaela Tashima permanece do diagnóstico à interface com a autoridade, ao lado do jurídico e das equipes técnicas do cliente.",
-      en: "IRIDIA runs regulation of complex operations end to end. Rafaela Tashima stays from diagnosis through the interface with the authority, beside counsel and the client’s technical teams.",
-    },
-    role: home.founderRole,
-    name: "Rafaela Mayumi Takaoka Tashima",
+    role: home.leadershipRole,
+    name: "Rafaela Tashima",
     portraitAlt: {
-      pt: "Retrato de Rafaela Mayumi Takaoka Tashima, fundadora e head de assuntos regulatórios da IRIDIA Consulting",
-      en: "Portrait of Rafaela Mayumi Takaoka Tashima, founder and head of regulatory affairs at IRIDIA Consulting",
+      pt: "Rafaela Tashima, fundadora e head de assuntos regulatórios da IRIDIA Consulting",
+      en: "Rafaela Tashima, founder and head of regulatory affairs at IRIDIA Consulting",
     },
-    bio: {
+    paragraphs: {
       pt: [
-        "Advogada inscrita na OAB/SP (459.079), graduada em Direito pelo Ibmec. Possui LL.M. em Direito Bancário, Societário, Financeiro e Mercado de Capitais e Executive MBA em Direito Internacional pela FGV Direito SP, e cursa atualmente dois LL.M.s pelo Ibmec — em Direito Tributário e em Direito Digital, Inovação e Novas Tecnologias.",
-        "Experiência executiva na liderança de assuntos regulatórios de operações aeroportuárias e logísticas internacionais de grande porte no Brasil. Mais de dez anos em ambientes de alta complexidade — aviação civil, comércio exterior e relação com autoridades brasileiras.",
-        "Na IRIDIA, o mandato não muda de mãos. A fundadora conduz a interface com as autoridades, em português, inglês e espanhol, a partir de São Paulo e Guarulhos, ao lado do escritório de advocacia, dos projetistas e das equipes técnicas de cada cliente.",
+        "Advogada inscrita na OAB/SP (459.079), Rafaela Tashima é fundadora da IRIDIA Consulting e responsável pela direção técnica de sua atuação regulatória e institucional.",
+        "Sua prática concentra-se na regulação da aviação civil, na segurança da aviação civil (AVSEC), na infraestrutura aeroportuária e nas operações aduaneiras. Atua na representação nacional AVSEC de operadores aéreos internacionais, no acompanhamento regulatório de projetos de infraestrutura e na condução de processos de alfandegamento, habilitações aduaneiras e aplicação de regimes aduaneiros especiais.",
+        "Assessora empresas nacionais e estrangeiras na interpretação e aplicação da legislação brasileira, na avaliação de riscos regulatórios e na condução de processos administrativos perante autoridades competentes, em coordenação com equipes jurídicas, operacionais e de compliance.",
       ],
       en: [
-        "Brazilian attorney admitted to the São Paulo Bar (OAB/SP 459.079), holding an LL.B. from Ibmec. She earned an LL.M. in Banking, Corporate, Finance, and Securities Law and an Executive MBA in International Law from FGV Direito SP, and is currently pursuing two LL.M. degrees at Ibmec — in Tax Law and in Digital Law, Innovation, and New Technologies.",
-        "She has led regulatory affairs for large-scale international airport and logistics operations in Brazil, with more than ten years in high-complexity settings — civil aviation, foreign trade, and engagement with Brazilian authorities.",
-        "At IRIDIA, the mandate does not change hands. The founder handles the interface with the authorities, in Portuguese, English, and Spanish, from São Paulo and Guarulhos, alongside each client’s law firm, designers, and technical teams.",
+        "A Brazilian attorney admitted to the São Paulo Bar (OAB/SP 459.079), Rafaela Tashima is the founder of IRIDIA Consulting and leads its regulatory and institutional advisory practice.",
+        "Her practice focuses on civil aviation regulation, aviation security (AVSEC), airport infrastructure, and customs operations. Her work includes national AVSEC representation for international air carriers, regulatory advisory on infrastructure projects, and the management of applications for customs-bonded facilities and other customs authorizations, as well as advisory on special customs regimes.",
+        "She advises Brazilian and international companies on the interpretation and application of Brazilian law, regulatory risk assessments, and administrative proceedings before the relevant authorities, working in coordination with legal, operational, and compliance teams.",
       ],
     },
-    credentials: {
+    educationLabel: { pt: "Formação acadêmica", en: "Education" },
+    education: {
       pt: [
-        "OAB/SP 459.079",
-        "Ibmec — Graduação em Direito",
-        "FGV Direito SP — LL.M. em Direito Bancário, Societário, Financeiro e Mercado de Capitais",
-        "FGV Direito SP — Executive MBA em Direito Internacional",
-        "Ibmec — LL.M. em Direito Tributário (em curso)",
-        "Ibmec — LL.M. em Direito Digital, Inovação e Novas Tecnologias (em curso)",
+        "Graduação em Direito — Ibmec",
+        "LL.M. em Direito Societário, Bancário, Financeiro e Mercado de Capitais — FGV Direito SP",
+        "Executive MBA em Direito Internacional — FGV Direito SP",
       ],
       en: [
-        "São Paulo Bar (OAB/SP) 459.079",
-        "Ibmec — LL.B.",
-        "FGV Direito SP — LL.M. in Banking, Corporate, Finance, and Securities Law",
-        "FGV Direito SP — Executive MBA in International Law and Legal Studies",
-        "Ibmec — LL.M. in Tax Law (in progress)",
-        "Ibmec — LL.M. in Digital Law, Innovation, and New Technologies (in progress)",
+        "Bachelor of Laws (LL.B.) — Ibmec",
+        "LL.M. in Banking, Corporate, Finance, and Securities Law — FGV Direito SP",
+        "Executive MBA in International Law — FGV Direito SP",
       ],
     },
-    practiceLabel: { pt: "Como o mandato funciona", en: "How a mandate works" },
-    practice: {
+    ongoingLabel: { pt: "Formação em curso", en: "Ongoing postgraduate studies" },
+    ongoing: {
       pt: [
-        {
-          title: "A mesma pessoa",
-          body: "Quem abre o mandato é quem fala com a autoridade seis meses depois. Não há um time de diagnóstico e outro de protocolo.",
-        },
-        {
-          title: "Ao lado de quem já está no caso",
-          body: "O jurídico do cliente, os projetistas, as construtoras e as equipes técnicas globais continuam no lugar deles. A IRIDIA entra na camada regulatória.",
-        },
-        {
-          title: "São Paulo e Guarulhos",
-          body: "Presença nas duas praças, e interface federal onde a operação exigir.",
-        },
-        {
-          title: "Três idiomas",
-          body: "Português, inglês e espanhol, para a matriz e para o órgão.",
-        },
+        "LL.M. em Direito Tributário — Ibmec",
+        "LL.M. em Direito Digital, Inovação e Novas Tecnologias — Ibmec",
       ],
       en: [
-        {
-          title: "The same person",
-          body: "The person who opens the mandate is the person who speaks to the authority six months later. There is no diagnosis team and a separate filing team.",
-        },
-        {
-          title: "Beside the people already on the matter",
-          body: "The client’s counsel, the designers, the contractors and the global technical teams stay in their place. IRIDIA takes the regulatory layer.",
-        },
-        {
-          title: "São Paulo and Guarulhos",
-          body: "A presence in both places, and a federal interface wherever the operation requires it.",
-        },
-        {
-          title: "Three languages",
-          body: "Portuguese, English and Spanish, for headquarters and for the authority.",
-        },
+        "LL.M. in Tax Law — Ibmec",
+        "LL.M. in Digital Law, Innovation, and New Technologies — Ibmec",
       ],
+    },
+    barLabel: { pt: "Inscrição profissional", en: "Bar admission" },
+    bar: {
+      pt: ["Ordem dos Advogados do Brasil — Seção São Paulo (OAB/SP 459.079)"],
+      en: ["Brazilian Bar Association, São Paulo Section (OAB/SP 459.079)"],
     },
   },
   contact: {
     label: { pt: "Contato", en: "Contact" },
-    title: { pt: "Fale com a IRIDIA", en: "Talk to IRIDIA" },
+    title: { pt: "Contato", en: "Contact" },
     description: {
-      pt: "Contato da IRIDIA Consulting: business@iridiaconsulting.com.br, +55 11 3428-4267, São Paulo e Guarulhos.",
-      en: "Contact IRIDIA Consulting: business@iridiaconsulting.com.br, +55 11 3428-4267, São Paulo and Guarulhos.",
+      pt: "Contato da IRIDIA Consulting: business@iridiaconsulting.com.br, +55 11 3428-4267. Sede em São Paulo, atuação em todo o território nacional.",
+      en: "Contact IRIDIA Consulting: business@iridiaconsulting.com.br, +55 11 3428-4267. Headquartered in São Paulo, with nationwide coverage across Brazil.",
     },
     lead: {
       pt: "Descreva a operação e a autoridade. A resposta sai de quem conduz o mandato.",
@@ -327,8 +325,8 @@ export const pages = {
     whatsapp: { pt: "WhatsApp", en: "WhatsApp" },
     where: { pt: "Presença", en: "Presence" },
     whereValue: {
-      pt: "São Paulo e Guarulhos. Interface com órgãos federais em todo o território nacional.",
-      en: "São Paulo and Guarulhos. Interface with federal authorities throughout Brazil.",
+      pt: "Sede em São Paulo, atuação em todo o território nacional.",
+      en: "Headquartered in São Paulo, with nationwide coverage across Brazil.",
     },
   },
 };
@@ -393,8 +391,8 @@ export const footer = {
   practice: { pt: "Atuação", en: "Practice" },
   firm: { pt: "Firma", en: "Firm" },
   languages: {
-    pt: "Atuação em português, inglês e espanhol.",
-    en: "The work is conducted in Portuguese, English and Spanish.",
+    pt: "Português · Inglês · Espanhol",
+    en: "Portuguese · English · Spanish",
   },
   rights: { pt: "Todos os direitos reservados.", en: "All rights reserved." },
   privacy: { pt: "Privacidade", en: "Privacy" },

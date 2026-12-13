@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLink, PageHero, container } from "@/components/ui";
+import { PageHero, container } from "@/components/ui";
 import { home, pages, ui } from "@/lib/dictionary";
 import { paths, servicePath } from "@/lib/routes";
 import { services } from "@/lib/services-content";
@@ -38,8 +38,13 @@ export function ServicesPage({ locale }: { locale: Locale }) {
       </section>
       <section className="bg-stone">
         <div className={`${container} flex flex-col gap-8 py-16 sm:flex-row sm:items-end sm:justify-between`}>
-          <p className="max-w-xl text-lg leading-relaxed text-ink">{home.ctaTitle[locale]}</p>
-          <ArrowLink href={paths.contact[locale]}>{ui.cta[locale]}</ArrowLink>
+          <h2 className="font-medium tracking-display text-3xl">{home.contactTitle[locale]}</h2>
+          <Link
+            href={paths.contact[locale]}
+            className="inline-flex items-center border border-ink px-6 py-3 text-sm font-medium tracking-wide text-ink hover:bg-obsidian hover:text-white"
+          >
+            {ui.cta[locale]}
+          </Link>
         </div>
       </section>
     </>

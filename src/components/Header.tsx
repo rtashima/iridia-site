@@ -47,7 +47,15 @@ export function Header({ locale }: { locale: Locale }) {
   }, [open]);
 
   const links = [
-    ...nav.map((item) => ({ href: paths[item.key][locale], label: item.label[locale] })),
+    { href: paths.about[locale], label: locale === "pt" ? "Sobre a IRIDIA" : "About IRIDIA" },
+    { href: paths.services[locale], label: locale === "pt" ? "Áreas de atuação" : "Practice Areas" },
+    {
+      href: `${paths.home[locale]}#${locale === "pt" ? "lideranca" : "leadership"}`,
+      label: locale === "pt" ? "Liderança" : "Leadership",
+    },
+    ...nav
+      .filter((item) => item.key === "insights")
+      .map((item) => ({ href: paths[item.key][locale], label: item.label[locale] })),
     { href: contact, label: locale === "pt" ? "Contato" : "Contact" },
   ];
 

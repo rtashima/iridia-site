@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/Logo";
-import { footer, nav } from "@/lib/dictionary";
+import { footer, home, nav } from "@/lib/dictionary";
 import { paths, servicePath } from "@/lib/routes";
 import { services } from "@/lib/services-content";
 import { site, type Locale } from "@/lib/site";
@@ -12,8 +12,9 @@ export function Footer({ locale }: { locale: Locale }) {
         <div className="lg:col-span-5">
           <Logo tone="reverse" className="h-9 w-auto" />
           <p className="mt-8 max-w-sm text-sm leading-relaxed text-white/65">{footer.blurb[locale]}</p>
-          <p className="mt-6 text-sm text-white/80">{site.locations.join("  ·  ")}</p>
-          <p className="mt-2 text-sm text-white/50">{footer.languages[locale]}</p>
+          <p className="mt-6 text-sm text-white/80">{home.presence[locale]}</p>
+          <p className="mt-4 text-[11px] font-medium uppercase tracking-[0.18em] text-white/40">{home.languagesLabel[locale]}</p>
+          <p className="mt-2 text-sm text-white/80">{home.languages[locale]}</p>
         </div>
         <div className="lg:col-span-4">
           <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-white/40">{footer.practice[locale]}</p>

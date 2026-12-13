@@ -23,12 +23,12 @@ export const services: ServiceContent[] = [
     id: "avsec",
     kicker: { pt: "01", en: "01" },
     title: {
-      pt: "Operações aeronáuticas, AVSEC e representação nacional",
-      en: "Aeronautical operations, AVSEC and national representation",
+      pt: "Aviação Civil, AVSEC e Representação Nacional",
+      en: "Civil Aviation, AVSEC, and National Representation",
     },
     summary: {
-      pt: "Responsável nacional AVSEC para operadores aéreos internacionais. Programas de segurança, controle de qualidade e a interface contínua com a ANAC.",
-      en: "National AVSEC representative for international air operators. Security programs, quality control and the continuous interface with ANAC.",
+      pt: "Assessoria regulatória a operadores aéreos internacionais, atuação como Responsável Nacional AVSEC, gestão de programas de segurança da aviação civil e acompanhamento de fiscalizações, auditorias e ações corretivas.",
+      en: "Regulatory advisory for international air carriers, service as designated national aviation security (AVSEC) representative in Brazil, management of aviation security programs, and support during regulatory inspections and audits, including corrective action management.",
     },
     lead: {
       pt: "Uma das quatro frentes: a representação nacional de operadores aéreos. Programas de segurança, controle de qualidade e a interface com a ANAC, a administração aeroportuária e as comissões de segurança — conduzidas dentro da mesma regulação, não como uma especialidade isolada.",
@@ -90,12 +90,12 @@ export const services: ServiceContent[] = [
     id: "infrastructure",
     kicker: { pt: "02", en: "02" },
     title: {
-      pt: "Projetos e infraestrutura em ambientes regulados",
-      en: "Projects and infrastructure in regulated environments",
+      pt: "Infraestrutura Aeroportuária e Projetos Regulados",
+      en: "Airport Infrastructure and Regulated Projects",
     },
     summary: {
-      pt: "Obras e projetos em ambiente aeroportuário — hangares, terminais e áreas alfandegadas — com a regulação acompanhando a planta, não correndo atrás dela.",
-      en: "Works and projects in an airport environment — hangars, terminals and bonded areas — with regulation following the drawing, not chasing it.",
+      pt: "Acompanhamento regulatório de projetos, obras e implantação de instalações aeroportuárias e logísticas, incluindo análise de projetos quanto aos requisitos AVSEC e aduaneiros, em coordenação com equipes de engenharia e concessionárias.",
+      en: "Regulatory advisory throughout the design, construction, and implementation of airport and logistics facilities, including project reviews against aviation security and customs requirements, in coordination with engineering teams and airport concessionaires.",
     },
     lead: {
       pt: "Um hangar, um terminal ou uma área alfandegada não se regulariza no fim da obra. AVSEC, controle de acesso, CFTV, biometria, raios-X e o perímetro precisam estar na planta, e a interface com Receita Federal, Polícia Federal e a concessionária precisa existir durante a obra e o comissionamento.",
@@ -157,12 +157,12 @@ export const services: ServiceContent[] = [
     id: "customs",
     kicker: { pt: "03", en: "03" },
     title: {
-      pt: "Alfandegamento, recintos especiais e operações cross-border",
-      en: "Bonding, special premises and cross-border operations",
+      pt: "Alfandegamento e Operações Aduaneiras",
+      en: "Customs-Bonded Facilities and Customs Operations",
     },
     summary: {
-      pt: "Habilitação de recintos e operações courier, com a camada técnica das integrações — API Recintos, CCT, CFTV — e a articulação com os órgãos anuentes.",
-      en: "Licensing of premises and courier operations, with the technical layer of the integrations — Recintos API, CCT, CCTV — and coordination with the intervening authorities.",
+      pt: "Condução de processos de alfandegamento de recintos, habilitações perante a Receita Federal (remessa expressa, PRC, Radar/Siscomex), certificação Operador Econômico Autorizado (OEA) e regimes aduaneiros especiais (Depósito Afiançado, Entreposto Aduaneiro, entre outros). Assessoria quanto aos requisitos de controle aduaneiro e à integração com os sistemas exigidos pela Receita Federal.",
+      en: "Management of applications to the Brazilian Federal Revenue Service (RFB) for the authorization of customs-bonded facilities, customs authorizations (express courier, Brazil's Remessa Conforme Program — PRC, and Radar/Siscomex registration), Authorized Economic Operator (AEO) certification, and special customs regimes (Depósito Afiançado, Entreposto Aduaneiro, among others). Advisory on customs control requirements and mandatory systems integration.",
     },
     lead: {
       pt: "Habilitar um recinto ou uma operação courier é um ato da Receita Federal, e a conformidade não termina no ADE. A operação precisa da integração que o controle pede, e dos órgãos anuentes que a carga de fato aciona.",
@@ -222,12 +222,12 @@ export const services: ServiceContent[] = [
     id: "institutional",
     kicker: { pt: "04", en: "04" },
     title: {
-      pt: "Assuntos regulatórios, governança normativa e interlocução institucional",
-      en: "Regulatory affairs, normative governance and institutional interface",
+      pt: "Assuntos Regulatórios e Relações Institucionais",
+      en: "Regulatory Affairs and Institutional Relations",
     },
     summary: {
-      pt: "A relação contínua com ANAC, Receita Federal, Polícia Federal, TSA, ICAO e concessionárias. Monitoramento normativo e atendimento em português, inglês e espanhol.",
-      en: "The continuous relationship with ANAC, the Federal Revenue, the Federal Police, TSA, ICAO and concessionaires. Regulatory monitoring, in Portuguese, English and Spanish.",
+      pt: "Análise normativa, avaliação de riscos regulatórios, acompanhamento de processos administrativos e interlocução técnica e institucional com ANAC, Receita Federal, Polícia Federal, MAPA e ANVISA, conforme a natureza da operação.",
+      en: "Regulatory analysis, risk assessments, support in administrative proceedings, and engagement with Brazil's National Civil Aviation Agency (ANAC), Federal Revenue Service (RFB), Federal Police, Ministry of Agriculture and Livestock (MAPA), and National Health Surveillance Agency (ANVISA), as applicable.",
     },
     lead: {
       pt: "A autorização e o programa não encerram a relação com o órgão. Consulta pública, mudança de norma, exigência e fiscalização voltam para quem já conhece o dossiê — e para quem fala a língua em que a matriz e a autoridade precisam ser traduzidas uma para a outra.",

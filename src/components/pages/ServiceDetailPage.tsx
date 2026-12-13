@@ -82,7 +82,7 @@ export function ServiceDetailPage({ locale, service }: { locale: Locale; service
             ))}
           </ul>
           <div className="mt-12">
-            <ArrowLink href={paths.contact[locale]}>{locale === "pt" ? "Fale com a IRIDIA" : "Talk to IRIDIA"}</ArrowLink>
+            <ArrowLink href={paths.contact[locale]}>{ui.cta[locale]}</ArrowLink>
           </div>
         </div>
       </section>
